@@ -1,0 +1,11 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw third-party data: download from the original sources (see Data/Data_Sources/README_REPLICATION.md)
+Data/Data_Sources/*
+!Data/Data_Sources/README_REPLICATION.md
+!Data/Data_Sources/Francisco/
+Data/Data_Sources/Francisco/*
+!Data/Data_Sources/Francisco/SHA256SUMS.txt
