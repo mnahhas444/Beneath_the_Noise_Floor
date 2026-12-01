@@ -1,0 +1,1 @@
+protest data 4e325143cf1540b9 | draws 1000 | alpha 0.5571888917

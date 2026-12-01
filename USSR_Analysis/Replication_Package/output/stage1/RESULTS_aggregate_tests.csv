@@ -1,0 +1,4 @@
+test,statistic,p,rule,supported
+H1 synchrony (primary),-6.858197900760033e-05,0.895,p <= 0.02,False
+H2 criticality,0.1111111111111111,0.395,"Holm, alpha 0.05; also R1 and R3",False
+H3 bloc slowing,1.833427981693809e-05,0.38,"Holm, alpha 0.05",False

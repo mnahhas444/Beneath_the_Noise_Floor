@@ -1,0 +1,4 @@
+pair,lag_search,slope,windows,skipped_share,dropped
+domestic-legal,True,-3.862113686047572e-06,1641,0.0,False
+domestic-bloc,False,-0.00016994638690436407,865,0.0,False
+bloc-legal,True,-3.1937436432389356e-05,1595,0.0,False

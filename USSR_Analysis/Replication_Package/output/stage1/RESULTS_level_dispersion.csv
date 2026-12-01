@@ -1,0 +1,3 @@
+channel,corr_level_raw_variance,corr_level_fano,corr_level_residual_variance
+domestic,0.81,0.67,0.91
+legal,0.87,0.46,0.92

@@ -1,0 +1,4 @@
+scenario,datasets,reject_p_le_0_05,interval_95,reject_p_le_0_025
+H3 null: constant memory (0.5),400,0.443,0.39-0.49,0.318
+H3 power: memory rising 0.5 -> 0.85 (moderate),400,0.823,0.78-0.86,0.743
+H3 power: memory rising 0.5 -> 0.97 (strong),400,0.865,0.83-0.90,0.78

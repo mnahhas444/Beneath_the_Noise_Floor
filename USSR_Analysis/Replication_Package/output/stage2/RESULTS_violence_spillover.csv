@@ -1,0 +1,12 @@
+analysis,specification,model,b,z,lead_z,note
+Violence spreads to neighbors,Regional neighbors,NB(1.03),0.299,3.4,-0.35,
+Violence spreads to neighbors,Regional neighbors,Poisson,0.292,2.87,-0.67,
+Violence spreads to neighbors,Shared borders,NB(1.03),0.333,3.89,-0.35,
+Violence spreads to neighbors,Shared borders,Poisson,0.318,3.77,-0.75,
+Violence spreads to neighbors,"Shared borders, Russia not a sender",NB(1.03),0.327,3.92,-0.53,
+Violence spreads to neighbors,"Shared borders, Russia not a sender",Poisson,0.289,3.18,-0.82,
+Violence spreads to neighbors,"Regional neighbors, drop Armenia and Azerbaijan",NB(1.03),0.613,2.11,-0.61,
+Violence spreads to neighbors,"Shared borders, drop Armenia and Azerbaijan",NB(1.03),0.608,3.8,-0.52,
+Within-republic escalation,Demonstrations -> violence (same republic),NB(1.03),0.247,1.78,3.42,
+Within-republic escalation,Violence -> demonstrations (same republic),NB(0.56),0.271,3.54,3.26,
+Violence spreads to neighbors,Shared borders: time-shift permutation,NB(1.03),0.333,,,"p (one-sided) = 0.037; null mean -0.002, max +0.507; 80 shifts"

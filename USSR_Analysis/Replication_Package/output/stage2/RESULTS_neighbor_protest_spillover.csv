@@ -1,0 +1,31 @@
+section,specification,model,b,z,lead_z,obs,note
+1 main,Regional neighbors,NB(0.56),0.159,3.3,0.08,3598.0,
+1 main,Regional neighbors,Poisson,0.161,4.04,-0.42,3598.0,
+2 falsify,Same-week neighbors (nb0) alongside lag 1,NB(0.56),-0.231,-3.38,,3598.0,
+2 falsify,Placebo neighbors from a random other region (20 draws),NB(0.56),,-0.86,,,median z; max z 1.32; share z >= main 0.00
+2 falsify (simulated),Lead (neighbors' next week): observed z vs simulated histories,NB(0.56),,0.08,,,"no spillover: mean z -1.56 (sd 1.19), observed at percentile 0.97; spillover 0.159: mean z +0.96 (sd 1.17), percentile 0.20; 60 histories each"
+2 falsify (simulated),Same-week neighbors: observed z vs simulated histories,NB(0.56),,-3.38,,,"no spillover: mean z -6.22 (sd 3.13), observed at percentile 0.90; spillover 0.159: mean z -5.57 (sd 2.38), percentile 0.93; 60 histories each"
+3 neighbors,Shared borders,NB(0.56),0.047,0.63,-0.51,3855.0,
+3 neighbors,Shared borders,Poisson,0.138,2.27,-1.53,3855.0,
+3 neighbors,"Shared borders, Russia not a sender",NB(0.56),0.077,1.51,-0.92,3855.0,
+3 neighbors,"Shared borders, Russia not a sender",Poisson,0.098,1.81,-1.4,3855.0,
+4 exclusions,"Drop Armenia and Azerbaijan (Karabakh), regional neighbors",NB(0.56),0.27,4.5,1.79,2827.0,
+4 exclusions,"Drop the Caucasus, regional neighbors",NB(0.56),0.27,4.5,1.79,2827.0,
+4 exclusions,"Drop Armenia and Azerbaijan (Karabakh), shared borders",NB(0.56),0.062,0.59,-0.36,3341.0,
+4 exclusions,"Drop the Caucasus, shared borders",NB(0.56),0.028,0.27,-0.41,3084.0,
+4 exclusions,Leave out Baltic,NB(0.56),0.124,2.51,-0.71,2827.0,
+4 exclusions,Leave out West,NB(0.56),0.112,1.66,-1.24,2827.0,
+4 exclusions,Leave out CAsia,NB(0.56),0.152,2.79,0.01,2313.0,
+4 periods,1987-1988,NB(0.56),0.264,1.79,2.19,1414.0,
+4 periods,1989,NB(0.56),0.143,2.32,0.3,728.0,
+4 periods,1990-1991,NB(0.56),0.154,2.59,-0.59,1456.0,
+4 periods,1987-1990 (before 1991),NB(0.56),0.182,2.93,0.4,2884.0,
+5 lags,Lags 1-4 jointly: lag 1,NB(0.56),0.129,2.67,,3598.0,
+5 lags,Lags 1-4 jointly: lag 2,NB(0.56),0.065,0.91,,3598.0,
+5 lags,Lags 1-4 jointly: lag 3,NB(0.56),-0.004,-0.11,,3598.0,
+5 lags,Lags 1-4 jointly: lag 4,NB(0.56),0.037,0.55,,3598.0,
+5 lags,Two-week aggregation,NB(0.56),0.103,2.15,1.08,1764.0,
+6 co-reporting,Co-reported events removed (23.6% of events),NB(0.56),0.097,1.83,-0.82,3598.0,
+7 permutation,Regional neighbors,NB(0.56),0.159,,,,"time-shift p (one-sided) = 0.010; null mean +0.006, sd 0.056, max +0.128; 100 shifts"
+7 permutation,"Shared borders, Russia not a sender",NB(0.56),0.077,,,,"time-shift p (one-sided) = 0.168; null mean +0.009, sd 0.061, max +0.167; 100 shifts"
+7 permutation,"Regional neighbors, co-reported events removed",NB(0.56),0.097,,,,"time-shift p (one-sided) = 0.069; null mean -0.005, sd 0.068, max +0.190; 100 shifts"
