@@ -1,0 +1,27 @@
+case,code,role,note
+USSR,SUN,core,
+USSR,RUS,core,RUS pre-1992 = RSFSR or USSR (ambiguous in Phoenix)
+USSR,UKR,republic,
+USSR,BLR,republic,
+USSR,EST,republic,
+USSR,LVA,republic,
+USSR,LTU,republic,
+USSR,MDA,republic,
+USSR,GEO,republic,drop when event located in USA (US state of Georgia)
+USSR,ARM,republic,
+USSR,AZE,republic,
+USSR,KAZ,republic,
+USSR,UZB,republic,
+USSR,TKM,republic,
+USSR,KGZ,republic,
+USSR,TJK,republic,
+USSR,POL,bloc,
+USSR,DDR,bloc,DEU not included: ambiguous East/West
+USSR,CSK,bloc,
+USSR,CZE,bloc,Czechoslovakia pre-1993
+USSR,HUN,bloc,
+USSR,ROU,bloc,
+USSR,BGR,bloc,
+USSR,MNG,bloc,
+USSR,USA,rival,
+USSR,CHN,rival,
