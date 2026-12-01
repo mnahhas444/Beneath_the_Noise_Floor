@@ -1,0 +1,6 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+                                        series                   window  events
+        Phoenix, SWB: all-country daily output 1985-01-01 to 1991-12-25  262292
+Phoenix, NYT and WSJ: all-country daily output 1985-01-01 to 1991-12-25  247967
+saved output\appendix\RESULTS_table2_exposure_totals.csv

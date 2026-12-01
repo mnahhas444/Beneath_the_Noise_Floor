@@ -1,0 +1,21 @@
+panel,pooled_p_raw,null_branching,null_decay,null_panels,false_positive_rate_at_0_05,calibrated_p
+Republics (weekly),0.0076,0.0,0.9,100,0.06,0.03
+Republics (weekly),0.0076,0.3,0.9,100,0.16,0.079
+Republics (weekly),0.0076,0.5,0.9,100,0.33,0.079
+Republics (weekly),0.0076,0.7,0.9,100,0.59,0.297
+Republics (weekly),0.0076,0.5,0.97,100,0.13,0.01
+"Bloc states, episodes (main)",0.1308,0.0,0.9,100,0.05,0.198
+"Bloc states, episodes (main)",0.1308,0.3,0.9,100,0.16,0.287
+"Bloc states, episodes (main)",0.1308,0.5,0.9,100,0.17,0.317
+"Bloc states, episodes (main)",0.1308,0.7,0.9,100,0.22,0.436
+"Bloc states, episodes (main)",0.1308,0.5,0.97,100,0.16,0.337
+"Bloc states, protest only",0.1392,0.0,0.9,100,0.04,0.188
+"Bloc states, protest only",0.1392,0.3,0.9,100,0.07,0.238
+"Bloc states, protest only",0.1392,0.5,0.9,100,0.2,0.416
+"Bloc states, protest only",0.1392,0.7,0.9,100,0.27,0.465
+"Bloc states, protest only",0.1392,0.5,0.97,100,0.11,0.327
+Pooled 16 units (republics + bloc episodes),0.0046,0.0,0.9,100,0.08,0.01
+Pooled 16 units (republics + bloc episodes),0.0046,0.3,0.9,100,0.26,0.089
+Pooled 16 units (republics + bloc episodes),0.0046,0.5,0.9,100,0.38,0.119
+Pooled 16 units (republics + bloc episodes),0.0046,0.7,0.9,100,0.62,0.347
+Pooled 16 units (republics + bloc episodes),0.0046,0.5,0.97,100,0.09,0.02

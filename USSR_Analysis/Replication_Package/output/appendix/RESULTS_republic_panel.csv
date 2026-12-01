@@ -1,0 +1,23 @@
+panel,resolution,dates,units,pooled_p_raw
+Republics,daily,real dates,10,0.792
+Republics,daily,placebo: 1 year earlier,9,0.3472
+Republics,weekly,real dates,10,0.0068
+Republics,weekly,placebo: 1 year earlier,9,0.1389
+Republics,weekly,window 20 weeks,10,0.0022
+Republics,weekly,window 36 weeks,10,0.0244
+Republics,weekly,detrend 6 weeks,10,0.0057
+Republics,weekly,detrend 13 weeks,10,0.0062
+Republics,weekly,8-week shuffle blocks,10,0.0051
+Republics,weekly,Lithuania dated 26 May 1989,10,0.0053
+Republics,weekly,end 30 days early,10,0.0134
+Republics,weekly,end 90 days early,10,0.0278
+Republics,weekly,leave out Lithuania,9,0.021
+Republics,weekly,leave out Azerbaidzhan,9,0.0243
+Republics,weekly,leave out Georgia,9,0.0139
+Republics,weekly,leave out RSFSR,9,0.0117
+Republics,weekly,leave out Ukraine,9,0.0078
+Republics,weekly,two-week aggregation,10,0.0023
+Republics,weekly,placebo: 180 days earlier,10,0.1014
+Republics,weekly,placebo: 270 days earlier,9,0.055
+Republics,weekly,placebo: 365 days earlier,9,0.1389
+Republics,weekly,placebo: 540 days earlier,7,0.1654

@@ -1,0 +1,13 @@
+spillover values: [0.0, 0.097, 0.159, 0.318] | NB dispersion: 0.557
+c1, c2, c3 = [0.097, 0.159, 0.318]
+                                     statistic  false_positive  power_c1  auc_c1  power_c2  auc_c2  power_c3  auc_c3  power_c2_two_sided  observed  observed_percentile_in_null
+       Republic-level spillover test (Stage 2)            0.05     0.653   0.906     0.933   0.986      1.00   1.000               0.807    3.2940                        0.990
+        Union aggregate: lag-1 autocorrelation            0.05     0.173   0.622     0.193   0.690      0.65   0.877               0.133    0.2789                        0.465
+ Union aggregate: rising autocorrelation (CSD)            0.05     0.093   0.564     0.100   0.595      0.14   0.597               0.080    0.0004                        0.130
+        Union aggregate: rising variance (CSD)            0.05     0.060   0.534     0.153   0.565      0.37   0.701               0.093    0.0105                        0.445
+Union aggregate: self-excitation (persistence)            0.05     0.120   0.638     0.187   0.654      0.62   0.894               0.160    0.2504                        0.460
+            Union aggregate: dispersion (Fano)            0.05     0.100   0.580     0.167   0.610      0.65   0.878               0.167   13.3519                        0.005
+          Cross-republic synchrony (same-week)            0.05     0.053   0.459     0.073   0.489      0.07   0.462               0.073    0.0631                        0.000
+               Rising cross-republic synchrony            0.05     0.080   0.549     0.080   0.553      0.14   0.580               0.053    0.0506                        0.925
+mean estimated spillover by scenario: {0.0: 0.003, 0.097: 0.097, 0.159: 0.156, 0.318: 0.316}
+saved output\bridge\RESULTS_aggregation_experiment.csv

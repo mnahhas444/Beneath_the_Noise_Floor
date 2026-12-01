@@ -1,0 +1,8 @@
+                                    0
+republic_weeks              2355.0000
+log_loss_without_neighbors     1.4354
+log_loss_with_neighbors        1.4345
+improvement_per_week           0.0150
+t                              0.3500
+weeks                        157.0000
+saved output\stage2\RESULTS_forecast_check.csv

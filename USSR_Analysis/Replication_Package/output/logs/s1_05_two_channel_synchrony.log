@@ -1,0 +1,25 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+{'specification': 'Domestic - legal (SWB)', 'slope_per_year': np.float64(-0.0014), 'p': np.float64(0.408), 'corr_first_year': np.float64(0.11), 'corr_last_year': np.float64(0.104)}
+{'specification': '  excluding Vilnius +-30 days', 'slope_per_year': np.float64(-0.0095), 'p': np.float64(0.656), 'corr_first_year': np.float64(0.11), 'corr_last_year': np.float64(0.079)}
+{'specification': '  excluding Vilnius and August coup +-30 days', 'slope_per_year': np.float64(-0.0032), 'p': np.float64(0.537), 'corr_first_year': np.float64(0.11), 'corr_last_year': np.float64(0.116)}
+{'specification': 'Domestic - legal (NYT+WSJ)', 'slope_per_year': np.float64(0.0213), 'p': np.float64(0.017), 'corr_first_year': np.float64(0.047), 'corr_last_year': np.float64(0.172)}
+{'specification': '  NYT+WSJ, 1987-1990 (before NYT pipeline break)', 'slope_per_year': np.float64(0.004), 'p': np.float64(0.366), 'corr_first_year': np.float64(0.047), 'corr_last_year': np.float64(0.082)}
+{'specification': '  SWB, 1987-1990', 'slope_per_year': np.float64(-0.0029), 'p': np.float64(0.483), 'corr_first_year': np.float64(0.11), 'corr_last_year': np.float64(0.129)}
+saved output\stage1\RESULTS_two_channel_synchrony.csv
+period     1987-1989  1987-1991  1990-1991
+lag_weeks                                 
+-6            -0.101     -0.018      0.036
+-5            -0.048     -0.084     -0.103
+-4            -0.060     -0.061     -0.054
+-3            -0.120     -0.078     -0.020
+-2             0.050      0.004     -0.038
+-1            -0.093      0.020      0.116
+ 0             0.070      0.108      0.146
+ 1             0.170      0.127      0.097
+ 2             0.148      0.063     -0.010
+ 3             0.013     -0.091     -0.166
+ 4            -0.015     -0.087     -0.098
+ 5            -0.004     -0.036     -0.015
+ 6             0.060      0.037      0.038
+saved output\stage1\RESULTS_lead_lag.csv

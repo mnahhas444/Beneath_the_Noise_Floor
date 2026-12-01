@@ -1,0 +1,63 @@
+{'panel': 'Republics', 'resolution': 'daily', 'dates': 'real dates', 'units': 10, 'pooled_p_raw': np.float64(0.792)}
+{'panel': 'Republics', 'resolution': 'daily', 'dates': 'placebo: 1 year earlier', 'units': 9, 'pooled_p_raw': np.float64(0.3472)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'real dates', 'units': 10, 'pooled_p_raw': np.float64(0.0068)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'placebo: 1 year earlier', 'units': 9, 'pooled_p_raw': np.float64(0.1389)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'window 20 weeks', 'units': 10, 'pooled_p_raw': np.float64(0.0022)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'window 36 weeks', 'units': 10, 'pooled_p_raw': np.float64(0.0244)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'detrend 6 weeks', 'units': 10, 'pooled_p_raw': np.float64(0.0057)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'detrend 13 weeks', 'units': 10, 'pooled_p_raw': np.float64(0.0062)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': '8-week shuffle blocks', 'units': 10, 'pooled_p_raw': np.float64(0.0051)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'Lithuania dated 26 May 1989', 'units': 10, 'pooled_p_raw': np.float64(0.0053)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'end 30 days early', 'units': 10, 'pooled_p_raw': np.float64(0.0134)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'end 90 days early', 'units': 10, 'pooled_p_raw': np.float64(0.0278)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'leave out Lithuania', 'units': 9, 'pooled_p_raw': np.float64(0.021)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'leave out Azerbaidzhan', 'units': 9, 'pooled_p_raw': np.float64(0.0243)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'leave out Georgia', 'units': 9, 'pooled_p_raw': np.float64(0.0139)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'leave out RSFSR', 'units': 9, 'pooled_p_raw': np.float64(0.0117)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'leave out Ukraine', 'units': 9, 'pooled_p_raw': np.float64(0.0078)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'two-week aggregation', 'units': 10, 'pooled_p_raw': np.float64(0.0023)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'placebo: 180 days earlier', 'units': 10, 'pooled_p_raw': np.float64(0.1014)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'placebo: 270 days earlier', 'units': 9, 'pooled_p_raw': np.float64(0.055)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'placebo: 365 days earlier', 'units': 9, 'pooled_p_raw': np.float64(0.1389)}
+{'panel': 'Republics', 'resolution': 'weekly', 'dates': 'placebo: 540 days earlier', 'units': 7, 'pooled_p_raw': np.float64(0.1654)}
+saved output\appendix\RESULTS_republic_panel.csv
+          unit  events  branching  decay  converged
+     Lithuania     119       0.39   0.80       True
+        Latvia      73       0.11   0.50       True
+  Azerbaidzhan     126       0.55   0.80       True
+       Georgia     215       0.50   0.80       True
+         RSFSR     791       0.44   0.93       True
+    Uzbekistan      92       0.06   0.80       True
+      Moldavia     103       0.22   0.80       True
+       Ukraine     517       0.33   0.93       True
+       Armenia     289       0.51   0.80       True
+       Estonia      35       0.01   0.50       True
+        Poland     505       0.43   0.80       True
+           GDR     198       0.70   0.93       True
+Czechoslovakia      79       0.00   0.80       True
+      Bulgaria      39       0.05   0.80       True
+       Hungary      55       0.07   0.50       True
+       Romania      22       0.73   0.50       True
+event-weighted mean branching: 0.4 | median: 0.36
+saved output\appendix\RESULTS_branching_ratios.csv
+{'panel': 'Republics (weekly)', 'pooled_p_raw': np.float64(0.0076), 'null_branching': 0.0, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.06, 'calibrated_p': np.float64(0.03)}
+{'panel': 'Republics (weekly)', 'pooled_p_raw': np.float64(0.0076), 'null_branching': 0.3, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.16, 'calibrated_p': np.float64(0.079)}
+{'panel': 'Republics (weekly)', 'pooled_p_raw': np.float64(0.0076), 'null_branching': 0.5, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.33, 'calibrated_p': np.float64(0.079)}
+{'panel': 'Republics (weekly)', 'pooled_p_raw': np.float64(0.0076), 'null_branching': 0.7, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.59, 'calibrated_p': np.float64(0.297)}
+{'panel': 'Republics (weekly)', 'pooled_p_raw': np.float64(0.0076), 'null_branching': 0.5, 'null_decay': 0.97, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.13, 'calibrated_p': np.float64(0.01)}
+{'panel': 'Bloc states, episodes (main)', 'pooled_p_raw': np.float64(0.1308), 'null_branching': 0.0, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.05, 'calibrated_p': np.float64(0.198)}
+{'panel': 'Bloc states, episodes (main)', 'pooled_p_raw': np.float64(0.1308), 'null_branching': 0.3, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.16, 'calibrated_p': np.float64(0.287)}
+{'panel': 'Bloc states, episodes (main)', 'pooled_p_raw': np.float64(0.1308), 'null_branching': 0.5, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.17, 'calibrated_p': np.float64(0.317)}
+{'panel': 'Bloc states, episodes (main)', 'pooled_p_raw': np.float64(0.1308), 'null_branching': 0.7, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.22, 'calibrated_p': np.float64(0.436)}
+{'panel': 'Bloc states, episodes (main)', 'pooled_p_raw': np.float64(0.1308), 'null_branching': 0.5, 'null_decay': 0.97, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.16, 'calibrated_p': np.float64(0.337)}
+{'panel': 'Bloc states, protest only', 'pooled_p_raw': np.float64(0.1392), 'null_branching': 0.0, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.04, 'calibrated_p': np.float64(0.188)}
+{'panel': 'Bloc states, protest only', 'pooled_p_raw': np.float64(0.1392), 'null_branching': 0.3, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.07, 'calibrated_p': np.float64(0.238)}
+{'panel': 'Bloc states, protest only', 'pooled_p_raw': np.float64(0.1392), 'null_branching': 0.5, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.2, 'calibrated_p': np.float64(0.416)}
+{'panel': 'Bloc states, protest only', 'pooled_p_raw': np.float64(0.1392), 'null_branching': 0.7, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.27, 'calibrated_p': np.float64(0.465)}
+{'panel': 'Bloc states, protest only', 'pooled_p_raw': np.float64(0.1392), 'null_branching': 0.5, 'null_decay': 0.97, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.11, 'calibrated_p': np.float64(0.327)}
+{'panel': 'Pooled 16 units (republics + bloc episodes)', 'pooled_p_raw': np.float64(0.0046), 'null_branching': 0.0, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.08, 'calibrated_p': np.float64(0.01)}
+{'panel': 'Pooled 16 units (republics + bloc episodes)', 'pooled_p_raw': np.float64(0.0046), 'null_branching': 0.3, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.26, 'calibrated_p': np.float64(0.089)}
+{'panel': 'Pooled 16 units (republics + bloc episodes)', 'pooled_p_raw': np.float64(0.0046), 'null_branching': 0.5, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.38, 'calibrated_p': np.float64(0.119)}
+{'panel': 'Pooled 16 units (republics + bloc episodes)', 'pooled_p_raw': np.float64(0.0046), 'null_branching': 0.7, 'null_decay': 0.9, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.62, 'calibrated_p': np.float64(0.347)}
+{'panel': 'Pooled 16 units (republics + bloc episodes)', 'pooled_p_raw': np.float64(0.0046), 'null_branching': 0.5, 'null_decay': 0.97, 'null_panels': 100, 'false_positive_rate_at_0_05': 0.09, 'calibrated_p': np.float64(0.02)}
+saved output\appendix\RESULTS_unit_level_calibration.csv

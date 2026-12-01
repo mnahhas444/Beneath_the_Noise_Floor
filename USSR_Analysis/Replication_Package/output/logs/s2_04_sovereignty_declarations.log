@@ -1,0 +1,62 @@
+          sample  declarations  trend_df  decay  branching   LR      p
+All declarations            43         4   0.50      0.119 3.81 0.0510
+All declarations            43         4   0.80      0.189 3.88 0.0489
+All declarations            43         4   0.90      0.226 2.78 0.0956
+All declarations            43         4   0.97      0.302 1.69 0.1938
+                               sample  declarations  trend_df  decay  branching   LR      p
+All declarations, more flexible trend            43         6   0.50      0.053 0.34 0.5581
+All declarations, more flexible trend            43         6   0.80      0.040 0.07 0.7889
+All declarations, more flexible trend            43         6   0.90      0.000 0.00 1.0000
+All declarations, more flexible trend            43         6   0.97      0.000 0.00 1.0000
+                               sample  declarations  trend_df  decay  branching  LR   p
+All declarations, more flexible trend            43         8   0.50        0.0   0 1.0
+All declarations, more flexible trend            43         8   0.80        0.0   0 1.0
+All declarations, more flexible trend            43         8   0.90        0.0   0 1.0
+All declarations, more flexible trend            43         8   0.97        0.0   0 1.0
+                                       sample  declarations  trend_df  decay  branching  LR   p
+Declarations within 3 days collapsed into one            31         4   0.50        0.0   0 1.0
+Declarations within 3 days collapsed into one            31         4   0.80        0.0   0 1.0
+Declarations within 3 days collapsed into one            31         4   0.90        0.0   0 1.0
+Declarations within 3 days collapsed into one            31         4   0.97        0.0   0 1.0
+                     sample  declarations  trend_df  decay  branching   LR      p
+Union republics (SSRs) only            15         4   0.50      0.131 2.02 0.1548
+Union republics (SSRs) only            15         4   0.80      0.113 0.68 0.4086
+Union republics (SSRs) only            15         4   0.90      0.034 0.03 0.8665
+Union republics (SSRs) only            15         4   0.97      0.000 0.00 1.0000
+                 sample  declarations  trend_df  decay  branching   LR      p
+Sub-republic units only            28         4   0.50      0.087 2.01 0.1565
+Sub-republic units only            28         4   0.80      0.206 3.14 0.0764
+Sub-republic units only            28         4   0.90      0.454 4.33 0.0375
+Sub-republic units only            28         4   0.97      0.789 5.27 0.0217
+                sample  declarations  trend_df  decay  branching   LR    p
+Before the August coup            41         4   0.50      0.016 0.03 0.87
+Before the August coup            41         4   0.80      0.000 0.00 1.00
+Before the August coup            41         4   0.90      0.000 0.00 1.00
+Before the August coup            41         4   0.97      0.000 0.00 1.00
+saved output\stage2\RESULTS_declaration_self_excitation.csv
+        republic movement_won    seating declaration  days_seat_to_declaration  days_after_russia
+         Estonia      PARTIAL 1990-03-29  1988-11-16                      -498               -573
+       Lithuania            Y 1990-03-10  1989-05-18                      -296               -390
+          Latvia            Y 1990-05-03  1989-07-28                      -279               -319
+  Azerbaijan SSR            N 1991-02-05  1989-09-23                      -500               -262
+    Georgian SSR            Y 1990-11-14  1990-03-09                      -250                -95
+    Russian SFSR      PARTIAL 1990-05-16  1990-06-12                        27                  0
+      Uzbekistan            N 1990-03-24  1990-06-20                        88                  8
+         Moldova      PARTIAL 1990-04-17  1990-06-23                        67                 11
+         Ukraine            N 1990-05-15  1990-07-16                        62                 34
+Byelorussian SSR            N 1990-05-15  1990-07-27                        73                 45
+    Turkmenistan            N 1990-01-18  1990-08-22                       216                 71
+    Armenian SSR            Y 1990-07-20  1990-08-23                        34                 72
+      Tajikistan            N 1990-04-12  1990-08-24                       134                 73
+      Kazakhstan            N 1990-04-24  1990-10-25                       184                135
+      Kyrgyzstan      PARTIAL 1990-04-10  1990-12-15                       249                186
+saved output\stage2\RESULTS_declaration_sequence.csv
+republics in the waiting-for-Russia check: ['Uzbekistan', 'Moldova', 'Ukraine', 'Byelorussian SSR', 'Turkmenistan', 'Tajikistan', 'Kazakhstan', 'Kyrgyzstan'] | declared before Russia: 0
+                                                                      0
+republics                                                             8
+names                 Uzbekistan; Moldova; Ukraine; Byelorussian SSR...
+p_lags_shuffled                                                    0.18
+p_constant_hazard                                                0.0223
+sd_days_from_seating                                               73.6
+sd_days_from_russia                                                62.0
+saved output\stage2\RESULTS_waiting_for_russia.csv

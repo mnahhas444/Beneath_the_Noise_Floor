@@ -1,0 +1,24 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+latent scale by channel: {'domestic': 0.7000000000000001, 'legal': 1.75}
+density_k      0.25   0.50   1.00   2.00   4.00
+coupling_max                                   
+0.0           0.060  0.080  0.070  0.090  0.065
+0.2           0.145  0.195  0.190  0.195  0.215
+0.4           0.370  0.475  0.475  0.510  0.480
+0.6           0.615  0.690  0.785  0.845  0.800
+saved output\stage1\RESULTS_power_by_density.csv

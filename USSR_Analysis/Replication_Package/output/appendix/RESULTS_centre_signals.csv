@@ -1,0 +1,13 @@
+signals,n,series,log_after_before,ratio,placebo_mean,p_two_sided
+all signals,13,protest,0.117,1.12,0.016,0.456
+all signals,13,violence,-0.068,0.93,0.016,0.52
+all signals,13,"legal (SWB, per 1,000 events)",0.015,1.02,0.013,0.989
+repression,5,protest,0.096,1.1,0.01,0.693
+repression,5,violence,-0.499,0.61,0.016,0.021
+repression,5,"legal (SWB, per 1,000 events)",-0.201,0.82,0.024,0.519
+concessions,2,protest,0.12,1.13,0.007,0.726
+concessions,2,violence,0.318,1.37,0.019,0.349
+concessions,2,"legal (SWB, per 1,000 events)",-0.051,0.95,0.009,0.897
+restrictions/coercion,3,protest,-0.1,0.9,0.02,0.648
+restrictions/coercion,3,violence,0.135,1.14,0.003,0.602
+restrictions/coercion,3,"legal (SWB, per 1,000 events)",0.146,1.16,0.005,0.736

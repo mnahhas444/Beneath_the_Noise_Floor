@@ -1,0 +1,5 @@
+scenario,spillover,histories,mean_estimate
+0,0.0,200,0.003
+1,0.097,150,0.097
+2,0.159,150,0.156
+3,0.318,100,0.316

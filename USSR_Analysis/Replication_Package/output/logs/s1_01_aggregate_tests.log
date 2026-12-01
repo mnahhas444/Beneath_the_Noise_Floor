@@ -1,0 +1,53 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+            swb_volume  domestic_n  legal_n  bloc_n  domestic_resid  legal_resid  bloc_resid
+date                                                                                        
+1988-02-15       126.0         0.0      1.0     1.0           -0.96         0.74        0.31
+1988-02-16       143.0         4.0      0.0     1.0            3.00        -0.74        0.30
+1988-02-17       154.0         0.0      0.0     0.0           -0.97        -0.77       -0.86
+1988-02-18        96.0         3.0      0.0     1.0            2.10        -0.61        0.30
+1988-02-19        80.0         1.0      0.0     1.0            0.04        -0.56        0.30
+1988-02-20        94.0         2.0      0.0     1.0            1.05        -0.61        0.30
+1988-02-21         0.0         7.0      NaN     1.0            3.00          NaN        0.29
+1988-02-22        86.0         1.0      0.0     1.0            0.02        -0.58        0.29
+1988-02-23       142.0         2.0      1.0     1.0            1.01         0.59        0.29
+1988-02-24       111.0         5.0      0.0     0.0            3.00        -0.66       -0.87
+1988-02-25       112.0         1.0      0.0     1.0           -0.01        -0.67        0.29
+1988-02-26        85.0         2.0      1.0     1.0            0.97         1.14        0.29
+1988-02-27        97.0         1.0      1.0     0.0           -0.03         0.99       -0.87
+1988-02-28         0.0         4.0      NaN     0.0            2.92          NaN       -0.87
+
+Valid days: {'domestic': 1820, 'legal': 2162, 'bloc': 1774}
+Share of residuals at the cap (|r| = 3): {'domestic': 0.036, 'legal': 0.044, 'bloc': 0.021}
+             pair  lag_search     slope  windows  skipped_share  dropped
+0  domestic-legal        True -0.000004     1641            0.0    False
+1   domestic-bloc       False -0.000170      865            0.0    False
+2      bloc-legal        True -0.000032     1595            0.0    False
+
+H1 statistic (mean slope per window step): -6.858e-05
+H1 p = 0.895  (199 surrogates)
+H1 NOT SUPPORTED (rule: p <= 0.02)
+1987H1    0.142
+1987H2    0.000
+1988H1    0.980
+1988H2    0.951
+1989H1    0.000
+1989H2    0.000
+1990H1    0.000
+1990H2    0.125
+1991H1    0.477
+1991H2    0.658
+Name: branching ratio, dtype: float64
+
+Overall branching ratio 0.423, decay 0.8, fallback: none
+H2 Kendall tau = 0.111, p = 0.395
+Whole-window AR(1) coefficient 0.119, residual SD 1.054
+H3 statistic (AC1 slope per window step): 1.833e-05
+H3 p = 0.380
+                  test  statistic     p                             rule  supported
+H1 synchrony (primary)  -0.000069 0.895                        p <= 0.02      False
+        H2 criticality   0.111111 0.395 Holm, alpha 0.05; also R1 and R3      False
+       H3 bloc slowing   0.000018 0.380                 Holm, alpha 0.05      False
+
+H2 support is provisional until the R1 and R3 checks are run (s1_02_robustness.py).
+Saved Tables 1 and 2 (.docx) to output/stage1

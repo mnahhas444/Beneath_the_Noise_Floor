@@ -1,0 +1,118 @@
+
+Aggregation experiment: detection of spillover at the republic and Union levels
+                           Statistic c = 0.097 (co-reported removed) c = 0.159 (main estimate) c = 0.318 (twice the main) Two-sided, c = 0.159 Observed value: percentile in no-spillover histories
+       Republic-level spillover test                     0.65 (0.91)               0.93 (0.99)                1.00 (1.00)                 0.81                                                 0.99
+        Union: lag-1 autocorrelation                     0.17 (0.62)               0.19 (0.69)                0.65 (0.88)                 0.13                                                 0.47
+ Union: rising autocorrelation (CSD)                     0.09 (0.56)               0.10 (0.59)                0.14 (0.60)                 0.08                                                 0.13
+        Union: rising variance (CSD)                     0.06 (0.53)               0.15 (0.56)                0.37 (0.70)                 0.09                                                 0.45
+Union: self-excitation (persistence)                     0.12 (0.64)               0.19 (0.65)                0.62 (0.89)                 0.16                                                 0.46
+            Union: dispersion (Fano)                     0.10 (0.58)               0.17 (0.61)                0.65 (0.88)                 0.17                                                 0.01
+Cross-republic synchrony (same-week)                     0.05 (0.46)               0.07 (0.49)                0.07 (0.46)                 0.07                                                 0.00
+     Rising cross-republic synchrony                     0.08 (0.55)               0.08 (0.55)                0.14 (0.58)                 0.05                                                 0.93
+saved TABLE_aggregation_experiment.docx
+
+Linear network aggregation: detection of spillover at the republic and Union levels
+                                    Shocks                      Network     Test q = 0.05 q = 0.1 q = 0.15 q = 0.2 q = 0.3 q = 0.5 q = 0.9
+                          No common shocks                     regional Republic     0.23    0.53     0.82    0.96    1.00    1.00    1.00
+                                                                           Union     0.13    0.25     0.40    0.51    0.79    0.99    1.00
+                                                                borders Republic     0.24    0.53     0.83    0.97    1.00    1.00    1.00
+                                                                           Union     0.14    0.26     0.44    0.62    0.91    1.00    1.00
+                                                  random (same density) Republic     0.31    0.69     0.95    0.99    1.00    1.00    1.00
+                                                                           Union     0.12    0.27     0.42    0.66    0.92    1.00    1.00
+                                           dense random (half of pairs) Republic     0.15    0.28     0.51    0.74    0.96    1.00    1.00
+                                                                           Union     0.18    0.33     0.59    0.74    0.97    1.00    1.00
+                         Union-wide shocks                     regional Republic     0.40    0.85     0.99    1.00    1.00    1.00    1.00
+                                                                           Union     0.09    0.18     0.31    0.42    0.70    0.98    1.00
+                                                                borders Republic     0.55    0.98     1.00    1.00    1.00    1.00    1.00
+                                                                           Union     0.11    0.22     0.41    0.56    0.86    1.00    1.00
+                                                  random (same density) Republic     0.49    0.96     1.00    1.00    1.00    1.00    1.00
+                                                                           Union     0.12    0.24     0.41    0.56    0.88    1.00    1.00
+                                           dense random (half of pairs) Republic     0.33    0.81     0.97    1.00    1.00    1.00    1.00
+                                                                           Union     0.13    0.25     0.44    0.66    0.92    1.00    1.00
+Union-wide shocks, same path every history                     regional Republic     0.34    0.84     1.00    1.00    1.00    1.00    1.00
+                                                                           Union     0.46    0.94     1.00    1.00    1.00    1.00    1.00
+                                                                borders Republic     0.55    0.99     1.00    1.00    1.00    1.00    1.00
+                                                                           Union     0.64    0.99     1.00    1.00    1.00    1.00    1.00
+                                                  random (same density) Republic     0.46    0.96     1.00    1.00    1.00    1.00    1.00
+                                                                           Union     0.67    0.99     1.00    1.00    1.00    1.00    1.00
+                                           dense random (half of pairs) Republic     0.28    0.71     0.97    1.00    1.00    1.00    1.00
+                                                                           Union     0.79    1.00     1.00    1.00    1.00    1.00    1.00
+              Union-wide + regional shocks                     regional Republic     0.18    0.43     0.72    0.90    1.00    1.00    1.00
+                                                                           Union     0.11    0.19     0.27    0.40    0.67    0.98    1.00
+                                                                borders Republic     0.37    0.82     0.99    1.00    1.00    1.00    1.00
+                                                                           Union     0.13    0.23     0.39    0.55    0.86    1.00    1.00
+                                                  random (same density) Republic     0.36    0.85     0.98    1.00    1.00    1.00    1.00
+                                                                           Union     0.10    0.21     0.34    0.55    0.84    1.00    1.00
+                                           dense random (half of pairs) Republic     0.24    0.58     0.87    0.98    1.00    1.00    1.00
+                                                                           Union     0.13    0.26     0.43    0.63    0.92    1.00    1.00
+saved TABLE_linear_aggregation.docx
+saved FIGURE_linear_aggregation.png/.pdf/.docx
+
+Telling spillover from regional shocks: lead-lag check in the linear system
+                                        Case Mean t, neighbors last week Mean t, neighbors next week (lead) Share with lag t > 1.96 and lead t < 1 Republic test false-alarm rate
+                   Spillover only (q = 0.15)                       +4.16                              -0.10                                  0.845                              —
+                    Regional shocks, φ = 0.5                       +8.64                             +16.59                                  0.000                              —
+                    Regional shocks, φ = 0.8                      +14.74                             +15.81                                  0.000                              —
+                Regional shocks, white noise                       -0.04                              +7.06                                  0.000                              —
+Regional shocks alone (SD 0.5), no spillover                           —                                  —                                      —                          0.996
+Regional shocks alone (SD 1.0), no spillover                           —                                  —                                      —                          1.000
+Regional shocks alone (SD 2.0), no spillover                           —                                  —                                      —                          1.000
+saved TABLE_linear_leadlag.docx
+
+Aggregation experiment with Union-wide waves unpinned and the RSFSR left out
+                     Level                     Statistic Pinned: c = 0.159 Pinned: c = 0.318 Pinned: two-sided, c = 0.159 Unpinned: c = 0.159 Unpinned: c = 0.318 Unpinned: two-sided, c = 0.159
+            Republic level       Republic spillover test                 —                 —                            —                0.93                1.00                           0.79
+       Union, 15 republics         Lag-1 autocorrelation              0.19              0.65                         0.13                0.14                0.26                           0.12
+                                         Rising variance              0.06              0.35                         0.07                0.09                0.07                           0.05
+                           Self-excitation (persistence)              0.21              0.60                         0.16                0.17                0.32                           0.14
+                                       Dispersion (Fano)              0.06              0.61                         0.06                0.14                0.24                           0.14
+Union, RSFSR left out (14)         Lag-1 autocorrelation              0.20              0.66                         0.11                0.16                0.27                           0.12
+                                         Rising variance              0.07              0.42                         0.09                0.09                0.03                           0.03
+                           Self-excitation (persistence)              0.23              0.71                         0.19                0.24                0.49                           0.19
+                                       Dispersion (Fano)              0.07              0.59                         0.07                0.14                0.27                           0.14
+saved TABLE_unpinned_aggregation.docx
+saved FIGURE_unpinned_aggregation.png/.pdf/.docx
+
+Aggregation experiment: detection of spillover by statistic and spillover strength
+           Level                     Statistic c = 0.097 (conservative) c = 0.159 (observed) c = 0.318 (double) AUC, observed c Real data: percentile among no-spillover histories
+  Republic level      Spillover test (Stage 2)                      65%                  93%               100%            0.99                                               99th
+     Union level         Lag-1 autocorrelation                      17%                  19%                65%            0.69                                               47th
+                 Self-excitation (persistence)                      12%                  19%                62%            0.65                                               46th
+                      Dispersion (Fano factor)                      10%                  17%                65%            0.61                                              0.5th
+Union level, CSD               Rising variance                       6%                  15%                37%            0.56                                               45th
+                        Rising autocorrelation                       9%                  10%                14%            0.59                                               13th
+  Cross-republic              Rising synchrony                       8%                   8%                14%            0.55                                               93rd
+                           Same-week synchrony                       5%                   7%                 7%            0.49                                          below all
+saved TABLE_aggregation_detection.docx
+
+Robustness of the aggregation gap, Panel A: linear network aggregation
+                                             Shocks        Regional Shared borders Random, same density    Dense random
+                                   No common shocks   51% (q = 0.2)  62% (q = 0.2)       42% (q = 0.15)   97% (q = 0.3)
+                                  Union-wide shocks  31% (q = 0.15)  22% (q = 0.1)        24% (q = 0.1)  44% (q = 0.15)
+                       Union-wide + regional shocks   40% (q = 0.2) 39% (q = 0.15)       34% (q = 0.15)   63% (q = 0.2)
+Union-wide shocks, same path every history (pinned) 100% (q = 0.15)  99% (q = 0.1)        99% (q = 0.1) 100% (q = 0.15)
+saved TABLE_aggregation_robustness_A.docx
+
+Robustness of the aggregation gap, Panel B: telling spillover from regional shocks
+                             Simulated world Mean lag t-statistic Mean lead t-statistic Share resembling spillover Republic test false alarms
+                   Spillover only (q = 0.15)                +4.16                 -0.10                        85%                          —
+                    Regional shocks, φ = 0.5                +8.64                +16.59                         0%                          —
+                    Regional shocks, φ = 0.8               +14.74                +15.81                         0%                          —
+                Regional shocks, white noise                -0.04                 +7.06                         0%                          —
+Regional shocks alone (SD 0.5), no spillover                    —                     —                          —                      99.6%
+Regional shocks alone (SD 1.0), no spillover                    —                     —                          —                     100.0%
+Regional shocks alone (SD 2.0), no spillover                    —                     —                          —                     100.0%
+saved TABLE_aggregation_robustness_B.docx
+
+Robustness of the aggregation gap, Panel C: Union-wide path unpinned and the RSFSR left out
+                Level                     Statistic Pinned, c = 0.159 Unpinned, c = 0.159 Pinned, c = 0.318 Unpinned, c = 0.318
+       Republic level      Spillover test (Stage 2)               93%                 92%              100%                100%
+  Union, 15 republics         Lag-1 autocorrelation               19%                 14%               64%                 26%
+                                    Rising variance                6%                  9%               35%                  6%
+                      Self-excitation (persistence)               22%                 16%               60%                 32%
+                                  Dispersion (Fano)                6%                 14%               62%                 24%
+Union, RSFSR left out         Lag-1 autocorrelation               20%                 16%               66%                 27%
+                                    Rising variance                7%                  8%               42%                  3%
+                      Self-excitation (persistence)               24%                 24%               72%                 49%
+                                  Dispersion (Fano)                6%                 14%               60%                 26%
+saved TABLE_aggregation_robustness_C.docx

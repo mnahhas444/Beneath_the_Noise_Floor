@@ -1,0 +1,14 @@
+violent events by republic: {'Estonia': 4, 'Latvia': 8, 'Lithuania': 20, 'Belorussia': 3, 'Ukraine': 36, 'Moldavia': 44, 'RSFSR': 85, 'Georgia': 205, 'Armenia': 114, 'Azerbaidzhan': 428, 'Kazakhstan': 33, 'Uzbekistan': 42, 'Kirgizia': 44, 'Tadzhikistan': 9, 'Turkmenia': 2}
+NB dispersion (ML): 1.032
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Regional neighbors', 'model': 'NB(1.03)', 'b': np.float64(0.299), 'z': np.float64(3.4), 'lead_z': np.float64(-0.35)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Regional neighbors', 'model': 'Poisson', 'b': np.float64(0.292), 'z': np.float64(2.87), 'lead_z': np.float64(-0.67)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders', 'model': 'NB(1.03)', 'b': np.float64(0.333), 'z': np.float64(3.89), 'lead_z': np.float64(-0.35)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders', 'model': 'Poisson', 'b': np.float64(0.318), 'z': np.float64(3.77), 'lead_z': np.float64(-0.75)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders, Russia not a sender', 'model': 'NB(1.03)', 'b': np.float64(0.327), 'z': np.float64(3.92), 'lead_z': np.float64(-0.53)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders, Russia not a sender', 'model': 'Poisson', 'b': np.float64(0.289), 'z': np.float64(3.18), 'lead_z': np.float64(-0.82)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Regional neighbors, drop Armenia and Azerbaijan', 'model': 'NB(1.03)', 'b': np.float64(0.613), 'z': np.float64(2.11), 'lead_z': np.float64(-0.61)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders, drop Armenia and Azerbaijan', 'model': 'NB(1.03)', 'b': np.float64(0.608), 'z': np.float64(3.8), 'lead_z': np.float64(-0.52)}
+{'analysis': 'Within-republic escalation', 'specification': 'Demonstrations -> violence (same republic)', 'model': 'NB(1.03)', 'b': np.float64(0.247), 'z': np.float64(1.78), 'lead_z': np.float64(3.42)}
+{'analysis': 'Within-republic escalation', 'specification': 'Violence -> demonstrations (same republic)', 'model': 'NB(0.56)', 'b': np.float64(0.271), 'z': np.float64(3.54), 'lead_z': np.float64(3.26)}
+{'analysis': 'Violence spreads to neighbors', 'specification': 'Shared borders: time-shift permutation', 'model': 'NB(1.03)', 'b': np.float64(0.333), 'z': nan, 'lead_z': nan, 'note': 'p (one-sided) = 0.037; null mean -0.002, max +0.507; 80 shifts'}
+saved output\stage2\RESULTS_violence_spillover.csv

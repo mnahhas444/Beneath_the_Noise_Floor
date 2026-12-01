@@ -1,0 +1,28 @@
+dispersion 0.557 | spillover values [0.0, 0.159, 0.318]
+c = 0.000: level offset k = -0.0376
+c = 0.159: level offset k = -0.0522
+c = 0.318: level offset k = -0.1450
+1400 tasks, 1400 already done, 0 to run, 7 workers
+finished in 0.0 min; 1400 results in SIMULATIONS_unpinned_aggregation.csv
+        part     mode           statistic  false_positive  power_main  n_main  power_2x  n_2x  power_main_two_sided  n_null     c       k
+       power   pinned         u15_agg_ac1            0.05       0.190   200.0     0.645 200.0                 0.130   300.0   NaN     NaN
+       power   pinned   u15_csd_var_trend            0.05       0.060   200.0     0.350 200.0                 0.070   300.0   NaN     NaN
+       power   pinned u15_agg_persistence            0.05       0.215   200.0     0.600 200.0                 0.160   300.0   NaN     NaN
+       power   pinned        u15_agg_fano            0.05       0.060   200.0     0.615 200.0                 0.060   300.0   NaN     NaN
+       power   pinned         u14_agg_ac1            0.05       0.205   200.0     0.660 200.0                 0.110   300.0   NaN     NaN
+       power   pinned   u14_csd_var_trend            0.05       0.070   200.0     0.425 200.0                 0.085   300.0   NaN     NaN
+       power   pinned u14_agg_persistence            0.05       0.235   200.0     0.715 200.0                 0.190   300.0   NaN     NaN
+       power   pinned        u14_agg_fano            0.05       0.065   200.0     0.595 200.0                 0.065   300.0   NaN     NaN
+       power unpinned         u15_agg_ac1            0.05       0.135   200.0     0.260 200.0                 0.115   300.0   NaN     NaN
+       power unpinned   u15_csd_var_trend            0.05       0.090   200.0     0.065 200.0                 0.050   300.0   NaN     NaN
+       power unpinned u15_agg_persistence            0.05       0.165   200.0     0.320 200.0                 0.140   300.0   NaN     NaN
+       power unpinned        u15_agg_fano            0.05       0.140   200.0     0.240 200.0                 0.140   300.0   NaN     NaN
+       power unpinned         u14_agg_ac1            0.05       0.160   200.0     0.270 200.0                 0.120   300.0   NaN     NaN
+       power unpinned   u14_csd_var_trend            0.05       0.085   200.0     0.030 200.0                 0.030   300.0   NaN     NaN
+       power unpinned u14_agg_persistence            0.05       0.245   200.0     0.490 200.0                 0.190   300.0   NaN     NaN
+       power unpinned        u14_agg_fano            0.05       0.145   200.0     0.265 200.0                 0.145   300.0   NaN     NaN
+       power unpinned               rep_z            0.05       0.925   200.0     1.000 200.0                 0.785   300.0   NaN     NaN
+level offset unpinned                 NaN             NaN         NaN     NaN       NaN   NaN                   NaN     NaN 0.000 -0.0376
+level offset unpinned                 NaN             NaN         NaN     NaN       NaN   NaN                   NaN     NaN 0.159 -0.0522
+level offset unpinned                 NaN             NaN         NaN     NaN       NaN   NaN                   NaN     NaN 0.318 -0.1450
+saved output\bridge\RESULTS_unpinned_aggregation.csv

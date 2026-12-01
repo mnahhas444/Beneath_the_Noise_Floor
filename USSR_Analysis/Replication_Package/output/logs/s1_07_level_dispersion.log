@@ -1,0 +1,7 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+ channel  corr_level_raw_variance  corr_level_fano  corr_level_residual_variance
+domestic                     0.81             0.67                          0.91
+   legal                     0.87             0.46                          0.92
+saved output\stage1\RESULTS_level_dispersion.csv
+saved output\stage1\RESULTS_level_dispersion_by_year.csv

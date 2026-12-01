@@ -1,0 +1,8 @@
+case,histories,mean_lag_t,mean_lead_t,share_lag_gt_1_96_and_lead_lt_1,false_alarm_rate
+Spillover only (q = .15),1000,4.16,-0.1,0.845,
+"Regional shocks, phi = .5",1000,8.64,16.59,0.0,
+"Regional shocks, phi = .8",1000,14.74,15.81,0.0,
+"Regional shocks, white noise",1000,-0.04,7.06,0.0,
+"Regional shocks alone (sd 0.5), no spillover: republic test false alarms",1000,,,,0.996
+"Regional shocks alone (sd 1.0), no spillover: republic test false alarms",1000,,,,1.0
+"Regional shocks alone (sd 2.0), no spillover: republic test false alarms",1000,,,,1.0

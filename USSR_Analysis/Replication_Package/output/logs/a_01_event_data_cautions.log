@@ -1,0 +1,46 @@
+year            1985  1986  1987  1988  1989
+country                                     
+Austria           17    50    26    38    28
+Bulgaria           5     2     8     8   282
+Czechoslovakia    14    26    39    52   227
+FRG              326   338   289   285   292
+GDR                1    12    28    55   526
+Hungary            1     6    15    42    51
+Netherlands      393   146   141    78    62
+Poland           284   304   242   403   662
+Romania           50     3    14     2    75
+saved output\appendix\RESULTS_francisco_density.csv
+{'series': 'Bloc pooled', 'control': False, 'counting': 'raw rows', 'events': 2340, 'ac1_rising_p_AR1': np.float64(0.002), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.01), 'var_rising_p_poisson': np.float64(0.003), 'ac1_rising_p_shuffle': np.float64(0.123), 'var_rising_p_shuffle': np.float64(0.57)}
+{'series': 'GDR', 'control': False, 'counting': 'raw rows', 'events': 470, 'ac1_rising_p_AR1': np.float64(0.994), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.043), 'var_rising_p_poisson': np.float64(0.99), 'ac1_rising_p_shuffle': np.float64(0.003), 'var_rising_p_shuffle': np.float64(0.963)}
+{'series': 'Poland', 'control': False, 'counting': 'raw rows', 'events': 1117, 'ac1_rising_p_AR1': np.float64(0.002), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.003), 'var_rising_p_poisson': np.float64(0.003), 'ac1_rising_p_shuffle': np.float64(0.603), 'var_rising_p_shuffle': np.float64(0.677)}
+{'series': 'Hungary', 'control': False, 'counting': 'raw rows', 'events': 84, 'ac1_rising_p_AR1': np.float64(0.964), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.113), 'var_rising_p_poisson': np.float64(0.723), 'ac1_rising_p_shuffle': np.float64(0.003), 'var_rising_p_shuffle': np.float64(0.953)}
+{'series': 'Czechoslovakia', 'control': False, 'counting': 'raw rows', 'events': 180, 'ac1_rising_p_AR1': np.float64(0.002), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.003), 'var_rising_p_poisson': np.float64(0.823), 'ac1_rising_p_shuffle': np.float64(0.003), 'var_rising_p_shuffle': np.float64(0.79)}
+{'series': 'Bulgaria', 'control': False, 'counting': 'raw rows', 'events': 219, 'ac1_rising_p_AR1': np.float64(0.998), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.117), 'var_rising_p_poisson': np.float64(1.0), 'ac1_rising_p_shuffle': np.float64(0.003), 'var_rising_p_shuffle': np.float64(0.97)}
+{'series': 'Romania', 'control': False, 'counting': 'raw rows', 'events': 85, 'ac1_rising_p_AR1': np.float64(1.0), 'var_rising_p_AR1': np.float64(1.0), 'ac1_rising_p_poisson': np.float64(0.993), 'var_rising_p_poisson': np.float64(0.01), 'ac1_rising_p_shuffle': np.float64(0.907), 'var_rising_p_shuffle': np.float64(0.057)}
+{'series': 'FRG', 'control': True, 'counting': 'raw rows', 'events': 1320, 'ac1_rising_p_AR1': np.float64(0.004), 'var_rising_p_AR1': np.float64(0.984), 'ac1_rising_p_poisson': np.float64(0.01), 'var_rising_p_poisson': np.float64(1.0), 'ac1_rising_p_shuffle': np.float64(0.13), 'var_rising_p_shuffle': np.float64(0.63)}
+{'series': 'Netherlands', 'control': True, 'counting': 'raw rows', 'events': 760, 'ac1_rising_p_AR1': np.float64(0.002), 'var_rising_p_AR1': np.float64(0.002), 'ac1_rising_p_poisson': np.float64(0.003), 'var_rising_p_poisson': np.float64(0.003), 'ac1_rising_p_shuffle': np.float64(0.003), 'var_rising_p_shuffle': np.float64(0.97)}
+{'series': 'Austria', 'control': True, 'counting': 'raw rows', 'events': 136, 'ac1_rising_p_AR1': np.float64(0.312), 'var_rising_p_AR1': np.float64(0.004), 'ac1_rising_p_poisson': np.float64(0.277), 'var_rising_p_poisson': np.float64(0.547), 'ac1_rising_p_shuffle': np.float64(0.407), 'var_rising_p_shuffle': np.float64(0.04)}
+{'series': 'Bloc pooled', 'control': False, 'counting': 'episodes', 'events': 1289, 'ac1_rising_p_AR1': np.float64(0.366), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'GDR', 'control': False, 'counting': 'episodes', 'events': 209, 'ac1_rising_p_AR1': np.float64(1.0), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'Poland', 'control': False, 'counting': 'episodes', 'events': 772, 'ac1_rising_p_AR1': np.float64(0.202), 'var_rising_p_AR1': np.float64(0.006)}
+{'series': 'Hungary', 'control': False, 'counting': 'episodes', 'events': 59, 'ac1_rising_p_AR1': np.float64(1.0), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'Czechoslovakia', 'control': False, 'counting': 'episodes', 'events': 101, 'ac1_rising_p_AR1': np.float64(0.548), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'Bulgaria', 'control': False, 'counting': 'episodes', 'events': 42, 'ac1_rising_p_AR1': np.float64(1.0), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'Romania', 'control': False, 'counting': 'episodes', 'events': 24, 'ac1_rising_p_AR1': np.float64(0.998), 'var_rising_p_AR1': np.float64(0.002)}
+{'series': 'FRG', 'control': True, 'counting': 'episodes', 'events': 873, 'ac1_rising_p_AR1': np.float64(0.974), 'var_rising_p_AR1': np.float64(0.784)}
+{'series': 'Netherlands', 'control': True, 'counting': 'episodes', 'events': 145, 'ac1_rising_p_AR1': np.float64(0.918), 'var_rising_p_AR1': np.float64(0.724)}
+{'series': 'Austria', 'control': True, 'counting': 'episodes', 'events': 110, 'ac1_rising_p_AR1': np.float64(0.51), 'var_rising_p_AR1': np.float64(0.018)}
+saved output\appendix\RESULTS_daily_tests_bloc_and_controls.csv
+{'specification': 'A Raw rows (each day of an ongoing event counted)', 'pooled_p_raw': np.float64(0.0002), 'Poland': np.float64(0.045), 'GDR': np.float64(0.188), 'Czechoslovakia': np.float64(0.036), 'Bulgaria': np.float64(0.001), 'Hungary': np.float64(0.307), 'Romania': np.float64(0.207)}
+{'specification': 'B Episodes (main)', 'pooled_p_raw': np.float64(0.0978), 'Poland': np.float64(0.102), 'GDR': np.float64(0.717), 'Czechoslovakia': np.float64(0.84), 'Bulgaria': np.float64(0.018), 'Hungary': np.float64(0.398), 'Romania': np.float64(0.133)}
+{'specification': 'C Episodes, start at first sustained activity', 'pooled_p_raw': np.float64(0.4601), 'Poland': np.float64(0.102), 'GDR': np.float64(0.576), 'Czechoslovakia': np.float64(0.704), 'Bulgaria': None, 'Hungary': np.float64(0.634), 'Romania': None}
+{'specification': 'D Episodes, Poland dated 6 Feb 1989 (Round Table)', 'pooled_p_raw': np.float64(0.1389), 'Poland': np.float64(0.16), 'GDR': np.float64(0.722), 'Czechoslovakia': np.float64(0.827), 'Bulgaria': np.float64(0.02), 'Hungary': np.float64(0.44), 'Romania': np.float64(0.161)}
+{'specification': 'E Episodes, Hungary dated 2 May 1989 (border)', 'pooled_p_raw': np.float64(0.0909), 'Poland': np.float64(0.102), 'GDR': np.float64(0.717), 'Czechoslovakia': np.float64(0.84), 'Bulgaria': np.float64(0.018), 'Hungary': np.float64(0.315), 'Romania': np.float64(0.161)}
+{'specification': 'F Episodes, end 4 weeks before transition', 'pooled_p_raw': np.float64(0.1747), 'Poland': np.float64(0.095), 'GDR': np.float64(0.706), 'Czechoslovakia': np.float64(0.794), 'Bulgaria': np.float64(0.024), 'Hungary': np.float64(0.41), 'Romania': np.float64(0.445)}
+{'specification': 'G Episodes, end 8 weeks before transition', 'pooled_p_raw': np.float64(0.2161), 'Poland': np.float64(0.134), 'GDR': np.float64(0.709), 'Czechoslovakia': np.float64(0.8), 'Bulgaria': np.float64(0.03), 'Hungary': np.float64(0.419), 'Romania': np.float64(0.451)}
+{'specification': 'H Episodes, protest only (exit events removed)', 'pooled_p_raw': np.float64(0.0879), 'Poland': np.float64(0.045), 'GDR': np.float64(0.611), 'Czechoslovakia': np.float64(0.905), 'Bulgaria': np.float64(0.033), 'Hungary': np.float64(0.398), 'Romania': np.float64(0.132)}
+{'specification': 'I Episodes, coercion series', 'pooled_p_raw': np.float64(0.6278), 'Poland': np.float64(0.21), 'GDR': np.float64(0.43), 'Czechoslovakia': np.float64(0.893), 'Bulgaria': np.float64(0.261), 'Hungary': np.float64(0.87), 'Romania': np.float64(0.521)}
+{'specification': 'Control FRG (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)', 'pooled_p_raw': None, 'end_1': np.float64(0.255), 'end_2': np.float64(0.588), 'end_3': np.float64(0.597), 'end_4': np.float64(0.599), 'end_5': np.float64(0.712)}
+{'specification': 'Control Netherlands (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)', 'pooled_p_raw': None, 'end_1': np.float64(0.334), 'end_2': np.float64(0.294), 'end_3': np.float64(0.347), 'end_4': np.float64(0.364), 'end_5': np.float64(0.511)}
+{'specification': 'Control Austria (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)', 'pooled_p_raw': None, 'end_1': np.float64(0.746), 'end_2': np.float64(0.355), 'end_3': np.float64(0.366), 'end_4': np.float64(0.449), 'end_5': np.float64(0.536)}
+saved output\appendix\RESULTS_weekly_bloc_tests.csv

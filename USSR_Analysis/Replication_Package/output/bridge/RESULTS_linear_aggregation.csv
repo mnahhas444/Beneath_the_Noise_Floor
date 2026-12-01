@@ -1,0 +1,145 @@
+scenario,network,q,c,histories,republic_power,union_power,union_ac1_mean,first_q_republic_ge_90
+No common shocks,regional,0.0,0.0,1000,0.05,0.05,0.29,False
+No common shocks,regional,0.05,0.0087,1000,0.233,0.133,0.314,False
+No common shocks,regional,0.1,0.0175,1000,0.53,0.249,0.335,False
+No common shocks,regional,0.15,0.0262,1000,0.822,0.404,0.36,False
+No common shocks,regional,0.2,0.035,1000,0.957,0.509,0.378,True
+No common shocks,regional,0.3,0.0525,1000,1.0,0.786,0.423,False
+No common shocks,regional,0.5,0.0875,1000,1.0,0.994,0.522,False
+No common shocks,regional,0.7,0.1225,1000,1.0,1.0,0.638,False
+No common shocks,regional,0.9,0.1575,1000,1.0,1.0,0.802,False
+No common shocks,borders,0.0,0.0,1000,0.05,0.05,0.295,False
+No common shocks,borders,0.05,0.0088,1000,0.238,0.14,0.321,False
+No common shocks,borders,0.1,0.0175,1000,0.53,0.255,0.345,False
+No common shocks,borders,0.15,0.0263,1000,0.827,0.442,0.375,False
+No common shocks,borders,0.2,0.0351,1000,0.971,0.625,0.403,True
+No common shocks,borders,0.3,0.0526,1000,1.0,0.912,0.461,False
+No common shocks,borders,0.5,0.0877,1000,1.0,1.0,0.586,False
+No common shocks,borders,0.7,0.1228,1000,1.0,1.0,0.72,False
+No common shocks,borders,0.9,0.1579,1000,1.0,1.0,0.877,False
+No common shocks,random (same density),0.0,0.0,1000,0.05,0.05,0.294,False
+No common shocks,random (same density),0.05,0.0112,1000,0.313,0.117,0.319,False
+No common shocks,random (same density),0.1,0.0223,1000,0.69,0.266,0.349,False
+No common shocks,random (same density),0.15,0.0335,1000,0.954,0.422,0.374,True
+No common shocks,random (same density),0.2,0.0447,1000,0.994,0.664,0.409,False
+No common shocks,random (same density),0.3,0.067,1000,1.0,0.92,0.466,False
+No common shocks,random (same density),0.5,0.1117,1000,1.0,1.0,0.594,False
+No common shocks,random (same density),0.7,0.1564,1000,1.0,1.0,0.729,False
+No common shocks,random (same density),0.9,0.2011,1000,1.0,1.0,0.884,False
+No common shocks,dense random (half of pairs),0.0,0.0,1000,0.05,0.05,0.292,False
+No common shocks,dense random (half of pairs),0.05,0.0048,1000,0.152,0.176,0.326,False
+No common shocks,dense random (half of pairs),0.1,0.0095,1000,0.285,0.327,0.357,False
+No common shocks,dense random (half of pairs),0.15,0.0143,1000,0.505,0.587,0.392,False
+No common shocks,dense random (half of pairs),0.2,0.019,1000,0.738,0.744,0.42,False
+No common shocks,dense random (half of pairs),0.3,0.0285,1000,0.963,0.966,0.489,True
+No common shocks,dense random (half of pairs),0.5,0.0475,1000,1.0,1.0,0.623,False
+No common shocks,dense random (half of pairs),0.7,0.0666,1000,1.0,1.0,0.761,False
+No common shocks,dense random (half of pairs),0.9,0.0856,1000,1.0,1.0,0.903,False
+Union-wide shocks,regional,0.0,0.0,1000,0.05,0.05,0.677,False
+Union-wide shocks,regional,0.05,0.0087,1000,0.399,0.089,0.687,False
+Union-wide shocks,regional,0.1,0.0175,1000,0.853,0.176,0.701,False
+Union-wide shocks,regional,0.15,0.0262,1000,0.991,0.307,0.714,True
+Union-wide shocks,regional,0.2,0.035,1000,1.0,0.423,0.728,False
+Union-wide shocks,regional,0.3,0.0525,1000,1.0,0.703,0.752,False
+Union-wide shocks,regional,0.5,0.0875,1000,1.0,0.98,0.8,False
+Union-wide shocks,regional,0.7,0.1225,1000,1.0,1.0,0.851,False
+Union-wide shocks,regional,0.9,0.1575,1000,1.0,1.0,0.909,False
+Union-wide shocks,borders,0.0,0.0,1000,0.05,0.05,0.677,False
+Union-wide shocks,borders,0.05,0.0088,1000,0.548,0.113,0.694,False
+Union-wide shocks,borders,0.1,0.0175,1000,0.977,0.216,0.708,True
+Union-wide shocks,borders,0.15,0.0263,1000,1.0,0.405,0.727,False
+Union-wide shocks,borders,0.2,0.0351,1000,1.0,0.555,0.741,False
+Union-wide shocks,borders,0.3,0.0526,1000,1.0,0.861,0.773,False
+Union-wide shocks,borders,0.5,0.0877,1000,1.0,0.997,0.831,False
+Union-wide shocks,borders,0.7,0.1228,1000,1.0,1.0,0.892,False
+Union-wide shocks,borders,0.9,0.1579,1000,1.0,1.0,0.953,False
+Union-wide shocks,random (same density),0.0,0.0,1000,0.05,0.05,0.674,False
+Union-wide shocks,random (same density),0.05,0.0112,1000,0.49,0.12,0.691,False
+Union-wide shocks,random (same density),0.1,0.0223,1000,0.956,0.236,0.709,True
+Union-wide shocks,random (same density),0.15,0.0335,1000,1.0,0.412,0.726,False
+Union-wide shocks,random (same density),0.2,0.0447,1000,1.0,0.558,0.739,False
+Union-wide shocks,random (same density),0.3,0.067,1000,1.0,0.878,0.771,False
+Union-wide shocks,random (same density),0.5,0.1117,1000,1.0,1.0,0.835,False
+Union-wide shocks,random (same density),0.7,0.1564,1000,1.0,1.0,0.895,False
+Union-wide shocks,random (same density),0.9,0.2011,1000,1.0,1.0,0.956,False
+Union-wide shocks,dense random (half of pairs),0.0,0.0,1000,0.05,0.05,0.676,False
+Union-wide shocks,dense random (half of pairs),0.05,0.0048,1000,0.331,0.128,0.694,False
+Union-wide shocks,dense random (half of pairs),0.1,0.0095,1000,0.806,0.247,0.715,False
+Union-wide shocks,dense random (half of pairs),0.15,0.0143,1000,0.973,0.44,0.732,True
+Union-wide shocks,dense random (half of pairs),0.2,0.019,1000,1.0,0.659,0.749,False
+Union-wide shocks,dense random (half of pairs),0.3,0.0285,1000,1.0,0.918,0.784,False
+Union-wide shocks,dense random (half of pairs),0.5,0.0475,1000,1.0,1.0,0.85,False
+Union-wide shocks,dense random (half of pairs),0.7,0.0666,1000,1.0,1.0,0.908,False
+Union-wide shocks,dense random (half of pairs),0.9,0.0856,1000,1.0,1.0,0.964,False
+"Union-wide shocks, same path every history",regional,0.0,0.0,1000,0.05,0.05,0.667,False
+"Union-wide shocks, same path every history",regional,0.05,0.0087,1000,0.339,0.457,0.679,False
+"Union-wide shocks, same path every history",regional,0.1,0.0175,1000,0.836,0.935,0.692,False
+"Union-wide shocks, same path every history",regional,0.15,0.0262,1000,0.997,1.0,0.704,True
+"Union-wide shocks, same path every history",regional,0.2,0.035,1000,1.0,1.0,0.716,False
+"Union-wide shocks, same path every history",regional,0.3,0.0525,1000,1.0,1.0,0.74,False
+"Union-wide shocks, same path every history",regional,0.5,0.0875,1000,1.0,1.0,0.786,False
+"Union-wide shocks, same path every history",regional,0.7,0.1225,1000,1.0,1.0,0.835,False
+"Union-wide shocks, same path every history",regional,0.9,0.1575,1000,1.0,1.0,0.9,False
+"Union-wide shocks, same path every history",borders,0.0,0.0,1000,0.05,0.05,0.667,False
+"Union-wide shocks, same path every history",borders,0.05,0.0088,1000,0.553,0.643,0.683,False
+"Union-wide shocks, same path every history",borders,0.1,0.0175,1000,0.988,0.991,0.698,True
+"Union-wide shocks, same path every history",borders,0.15,0.0263,1000,1.0,1.0,0.714,False
+"Union-wide shocks, same path every history",borders,0.2,0.0351,1000,1.0,1.0,0.729,False
+"Union-wide shocks, same path every history",borders,0.3,0.0526,1000,1.0,1.0,0.759,False
+"Union-wide shocks, same path every history",borders,0.5,0.0877,1000,1.0,1.0,0.817,False
+"Union-wide shocks, same path every history",borders,0.7,0.1228,1000,1.0,1.0,0.877,False
+"Union-wide shocks, same path every history",borders,0.9,0.1579,1000,1.0,1.0,0.949,False
+"Union-wide shocks, same path every history",random (same density),0.0,0.0,1000,0.05,0.05,0.666,False
+"Union-wide shocks, same path every history",random (same density),0.05,0.0112,1000,0.464,0.67,0.683,False
+"Union-wide shocks, same path every history",random (same density),0.1,0.0223,1000,0.959,0.994,0.698,True
+"Union-wide shocks, same path every history",random (same density),0.15,0.0335,1000,0.999,1.0,0.714,False
+"Union-wide shocks, same path every history",random (same density),0.2,0.0447,1000,1.0,1.0,0.729,False
+"Union-wide shocks, same path every history",random (same density),0.3,0.067,1000,1.0,1.0,0.759,False
+"Union-wide shocks, same path every history",random (same density),0.5,0.1117,1000,1.0,1.0,0.819,False
+"Union-wide shocks, same path every history",random (same density),0.7,0.1564,1000,1.0,1.0,0.88,False
+"Union-wide shocks, same path every history",random (same density),0.9,0.2011,1000,1.0,1.0,0.953,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.0,0.0,1000,0.05,0.05,0.666,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.05,0.0048,1000,0.279,0.79,0.685,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.1,0.0095,1000,0.713,0.999,0.703,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.15,0.0143,1000,0.967,1.0,0.72,True
+"Union-wide shocks, same path every history",dense random (half of pairs),0.2,0.019,1000,0.998,1.0,0.738,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.3,0.0285,1000,1.0,1.0,0.771,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.5,0.0475,1000,1.0,1.0,0.834,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.7,0.0666,1000,1.0,1.0,0.894,False
+"Union-wide shocks, same path every history",dense random (half of pairs),0.9,0.0856,1000,1.0,1.0,0.961,False
+Union-wide + regional shocks,regional,0.0,0.0,1000,0.05,0.05,0.676,False
+Union-wide + regional shocks,regional,0.05,0.0087,1000,0.183,0.11,0.69,False
+Union-wide + regional shocks,regional,0.1,0.0175,1000,0.428,0.187,0.703,False
+Union-wide + regional shocks,regional,0.15,0.0262,1000,0.717,0.269,0.716,False
+Union-wide + regional shocks,regional,0.2,0.035,1000,0.904,0.397,0.728,True
+Union-wide + regional shocks,regional,0.3,0.0525,1000,0.998,0.666,0.752,False
+Union-wide + regional shocks,regional,0.5,0.0875,1000,1.0,0.981,0.804,False
+Union-wide + regional shocks,regional,0.7,0.1225,1000,1.0,1.0,0.855,False
+Union-wide + regional shocks,regional,0.9,0.1575,1000,1.0,1.0,0.916,False
+Union-wide + regional shocks,borders,0.0,0.0,1000,0.05,0.05,0.676,False
+Union-wide + regional shocks,borders,0.05,0.0088,1000,0.368,0.127,0.694,False
+Union-wide + regional shocks,borders,0.1,0.0175,1000,0.823,0.228,0.709,False
+Union-wide + regional shocks,borders,0.15,0.0263,1000,0.987,0.391,0.724,True
+Union-wide + regional shocks,borders,0.2,0.0351,1000,1.0,0.554,0.74,False
+Union-wide + regional shocks,borders,0.3,0.0526,1000,1.0,0.859,0.772,False
+Union-wide + regional shocks,borders,0.5,0.0877,1000,1.0,0.999,0.832,False
+Union-wide + regional shocks,borders,0.7,0.1228,1000,1.0,1.0,0.891,False
+Union-wide + regional shocks,borders,0.9,0.1579,1000,1.0,1.0,0.953,False
+Union-wide + regional shocks,random (same density),0.0,0.0,1000,0.05,0.05,0.676,False
+Union-wide + regional shocks,random (same density),0.05,0.0112,1000,0.365,0.1,0.694,False
+Union-wide + regional shocks,random (same density),0.1,0.0223,1000,0.851,0.206,0.709,False
+Union-wide + regional shocks,random (same density),0.15,0.0335,1000,0.985,0.341,0.724,True
+Union-wide + regional shocks,random (same density),0.2,0.0447,1000,1.0,0.551,0.742,False
+Union-wide + regional shocks,random (same density),0.3,0.067,1000,1.0,0.836,0.773,False
+Union-wide + regional shocks,random (same density),0.5,0.1117,1000,1.0,0.998,0.834,False
+Union-wide + regional shocks,random (same density),0.7,0.1564,1000,1.0,1.0,0.896,False
+Union-wide + regional shocks,random (same density),0.9,0.2011,1000,1.0,1.0,0.956,False
+Union-wide + regional shocks,dense random (half of pairs),0.0,0.0,1000,0.05,0.05,0.678,False
+Union-wide + regional shocks,dense random (half of pairs),0.05,0.0048,1000,0.243,0.126,0.695,False
+Union-wide + regional shocks,dense random (half of pairs),0.1,0.0095,1000,0.584,0.26,0.715,False
+Union-wide + regional shocks,dense random (half of pairs),0.15,0.0143,1000,0.87,0.431,0.732,False
+Union-wide + regional shocks,dense random (half of pairs),0.2,0.019,1000,0.984,0.634,0.75,True
+Union-wide + regional shocks,dense random (half of pairs),0.3,0.0285,1000,1.0,0.924,0.786,False
+Union-wide + regional shocks,dense random (half of pairs),0.5,0.0475,1000,1.0,0.999,0.849,False
+Union-wide + regional shocks,dense random (half of pairs),0.7,0.0666,1000,1.0,1.0,0.908,False
+Union-wide + regional shocks,dense random (half of pairs),0.9,0.0856,1000,1.0,1.0,0.963,False

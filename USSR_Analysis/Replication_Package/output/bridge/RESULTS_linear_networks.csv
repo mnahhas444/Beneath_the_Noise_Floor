@@ -1,0 +1,115 @@
+network,i,j
+regional,Estonia,Latvia
+regional,Estonia,Lithuania
+regional,Latvia,Lithuania
+regional,Belorussia,Ukraine
+regional,Belorussia,Moldavia
+regional,Ukraine,Moldavia
+regional,Georgia,Armenia
+regional,Georgia,Azerbaidzhan
+regional,Armenia,Azerbaidzhan
+regional,Kazakhstan,Uzbekistan
+regional,Kazakhstan,Kirgizia
+regional,Kazakhstan,Tadzhikistan
+regional,Kazakhstan,Turkmenia
+regional,Uzbekistan,Kirgizia
+regional,Uzbekistan,Tadzhikistan
+regional,Uzbekistan,Turkmenia
+regional,Kirgizia,Tadzhikistan
+regional,Kirgizia,Turkmenia
+regional,Tadzhikistan,Turkmenia
+borders,Estonia,Latvia
+borders,Estonia,RSFSR
+borders,Latvia,Lithuania
+borders,Latvia,Belorussia
+borders,Latvia,RSFSR
+borders,Lithuania,Belorussia
+borders,Lithuania,RSFSR
+borders,Belorussia,Ukraine
+borders,Belorussia,RSFSR
+borders,Ukraine,Moldavia
+borders,Ukraine,RSFSR
+borders,RSFSR,Georgia
+borders,RSFSR,Azerbaidzhan
+borders,RSFSR,Kazakhstan
+borders,Georgia,Armenia
+borders,Georgia,Azerbaidzhan
+borders,Armenia,Azerbaidzhan
+borders,Kazakhstan,Uzbekistan
+borders,Kazakhstan,Kirgizia
+borders,Kazakhstan,Turkmenia
+borders,Uzbekistan,Kirgizia
+borders,Uzbekistan,Tadzhikistan
+borders,Uzbekistan,Turkmenia
+borders,Kirgizia,Tadzhikistan
+random (same density),Estonia,Uzbekistan
+random (same density),Latvia,Moldavia
+random (same density),Latvia,Armenia
+random (same density),Latvia,Turkmenia
+random (same density),Lithuania,Ukraine
+random (same density),Lithuania,Azerbaidzhan
+random (same density),Lithuania,Uzbekistan
+random (same density),Belorussia,Moldavia
+random (same density),Belorussia,Armenia
+random (same density),Belorussia,Tadzhikistan
+random (same density),Ukraine,Georgia
+random (same density),Ukraine,Kazakhstan
+random (same density),Moldavia,Tadzhikistan
+random (same density),RSFSR,Armenia
+random (same density),RSFSR,Uzbekistan
+random (same density),Georgia,Armenia
+random (same density),Armenia,Azerbaidzhan
+random (same density),Azerbaidzhan,Kazakhstan
+random (same density),Azerbaidzhan,Uzbekistan
+dense random (half of pairs),Estonia,Lithuania
+dense random (half of pairs),Estonia,Belorussia
+dense random (half of pairs),Estonia,Ukraine
+dense random (half of pairs),Estonia,Moldavia
+dense random (half of pairs),Estonia,RSFSR
+dense random (half of pairs),Estonia,Armenia
+dense random (half of pairs),Estonia,Kirgizia
+dense random (half of pairs),Estonia,Tadzhikistan
+dense random (half of pairs),Estonia,Turkmenia
+dense random (half of pairs),Latvia,Belorussia
+dense random (half of pairs),Latvia,Moldavia
+dense random (half of pairs),Latvia,RSFSR
+dense random (half of pairs),Latvia,Azerbaidzhan
+dense random (half of pairs),Latvia,Kirgizia
+dense random (half of pairs),Latvia,Tadzhikistan
+dense random (half of pairs),Lithuania,Belorussia
+dense random (half of pairs),Lithuania,Moldavia
+dense random (half of pairs),Lithuania,Uzbekistan
+dense random (half of pairs),Belorussia,Ukraine
+dense random (half of pairs),Belorussia,Georgia
+dense random (half of pairs),Belorussia,Uzbekistan
+dense random (half of pairs),Belorussia,Kirgizia
+dense random (half of pairs),Belorussia,Tadzhikistan
+dense random (half of pairs),Belorussia,Turkmenia
+dense random (half of pairs),Ukraine,Georgia
+dense random (half of pairs),Ukraine,Uzbekistan
+dense random (half of pairs),Ukraine,Tadzhikistan
+dense random (half of pairs),Ukraine,Turkmenia
+dense random (half of pairs),Moldavia,RSFSR
+dense random (half of pairs),Moldavia,Georgia
+dense random (half of pairs),Moldavia,Azerbaidzhan
+dense random (half of pairs),Moldavia,Uzbekistan
+dense random (half of pairs),Moldavia,Tadzhikistan
+dense random (half of pairs),Moldavia,Turkmenia
+dense random (half of pairs),RSFSR,Georgia
+dense random (half of pairs),RSFSR,Azerbaidzhan
+dense random (half of pairs),RSFSR,Kazakhstan
+dense random (half of pairs),RSFSR,Uzbekistan
+dense random (half of pairs),RSFSR,Kirgizia
+dense random (half of pairs),RSFSR,Turkmenia
+dense random (half of pairs),Georgia,Azerbaidzhan
+dense random (half of pairs),Georgia,Kazakhstan
+dense random (half of pairs),Georgia,Kirgizia
+dense random (half of pairs),Armenia,Kirgizia
+dense random (half of pairs),Armenia,Tadzhikistan
+dense random (half of pairs),Armenia,Turkmenia
+dense random (half of pairs),Azerbaidzhan,Kazakhstan
+dense random (half of pairs),Azerbaidzhan,Uzbekistan
+dense random (half of pairs),Kazakhstan,Tadzhikistan
+dense random (half of pairs),Uzbekistan,Turkmenia
+dense random (half of pairs),Kirgizia,Tadzhikistan
+dense random (half of pairs),Tadzhikistan,Turkmenia

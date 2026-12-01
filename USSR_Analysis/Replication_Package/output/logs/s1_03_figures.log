@@ -1,0 +1,3 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+p-values reproduce 01: 0.895 0.395 0.38

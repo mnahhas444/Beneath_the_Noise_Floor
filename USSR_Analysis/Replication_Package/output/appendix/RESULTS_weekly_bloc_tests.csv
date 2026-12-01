@@ -1,0 +1,13 @@
+specification,pooled_p_raw,Poland,GDR,Czechoslovakia,Bulgaria,Hungary,Romania,end_1,end_2,end_3,end_4,end_5
+A Raw rows (each day of an ongoing event counted),0.0002,0.045,0.188,0.036,0.001,0.307,0.207,,,,,
+B Episodes (main),0.0978,0.102,0.717,0.84,0.018,0.398,0.133,,,,,
+"C Episodes, start at first sustained activity",0.4601,0.102,0.576,0.704,,0.634,,,,,,
+"D Episodes, Poland dated 6 Feb 1989 (Round Table)",0.1389,0.16,0.722,0.827,0.02,0.44,0.161,,,,,
+"E Episodes, Hungary dated 2 May 1989 (border)",0.0909,0.102,0.717,0.84,0.018,0.315,0.161,,,,,
+"F Episodes, end 4 weeks before transition",0.1747,0.095,0.706,0.794,0.024,0.41,0.445,,,,,
+"G Episodes, end 8 weeks before transition",0.2161,0.134,0.709,0.8,0.03,0.419,0.451,,,,,
+"H Episodes, protest only (exit events removed)",0.0879,0.045,0.611,0.905,0.033,0.398,0.132,,,,,
+"I Episodes, coercion series",0.6278,0.21,0.43,0.893,0.261,0.87,0.521,,,,,
+"Control FRG (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)",,,,,,,,0.255,0.588,0.597,0.599,0.712
+"Control Netherlands (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)",,,,,,,,0.334,0.294,0.347,0.364,0.511
+"Control Austria (episodes; end dates 1988-11-16, 1989-05-18, 1989-07-28, 1989-09-23, 1989-12-15)",,,,,,,,0.746,0.355,0.366,0.449,0.536

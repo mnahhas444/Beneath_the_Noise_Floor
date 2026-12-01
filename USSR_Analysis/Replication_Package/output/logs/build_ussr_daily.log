@@ -1,0 +1,33 @@
+[0] PhoenixBLN-SWB_1979-2019.csv: checksum OK
+[1] swb: 5925 USR republic actors recoded, 151474 blank actor types filled from *_others
+[1] swb: 473401 events, 6847 duplicates dropped
+[1] swb: by channel: {'rival': 5805, 'domestic_periph': 4828, 'bloc': 4660, 'legal': 2741, 'domestic_core': 2591, 'bloc_rival': 2234}
+[0] PhoenixNYT_1945-2005.csv: checksum OK
+[1] nyt: 997 USR republic actors recoded, 66839 blank actor types filled from *_others
+[1] nyt: 237016 events, 14308 duplicates dropped
+[1] nyt: by channel: {'rival': 2898, 'domestic_core': 645, 'domestic_periph': 629, 'bloc_rival': 479, 'bloc': 388, 'legal': 331}
+[0] PhoenixWSJ_1945-2006.csv: checksum OK
+[1] wsj: 606 USR republic actors recoded, 36629 blank actor types filled from *_others
+[1] wsj: 195253 events, 11725 duplicates dropped
+[1] wsj: by channel: {'rival': 1476, 'bloc_rival': 297, 'legal': 267, 'domestic_core': 245, 'domestic_periph': 235, 'bloc': 201}
+[1] WSJ events duplicating an NYT event (within 2 days): 287 of 2721 dropped
+[0] disagg.sovieteventdata.zip: checksum OK
+[2] Beissinger: 5583 demonstrations, 2004 violent events; large = 4000+ participants
+[0] mmALL_073120_csv.csv: checksum OK
+[3] Mass Mobilization: 87 USSR/republic protests, 1990-91
+[5] USSR daily panel: 4748 days x 199 columns
+
+[6] Vilnius, Jan 1991:
+            beis_demos_n  beis_demos_ltu_n  swb_volume  swb_legal_all_n  swb_legal_all_rate  swb_domestic_periph_all_n  nytwsj_domestic_periph_all_n  flag_swb_no_output  marker_signal_repression
+date                                                                                                                                                                                              
+1991-01-10           3.0               1.0         176              0.0            0.000000                        1.0                           0.0                   0                         0
+1991-01-11          11.0               4.0         191             18.0           94.240838                        4.0                           0.0                   0                         0
+1991-01-12           6.0               1.0         154              0.0            0.000000                        0.0                           0.0                   0                         0
+1991-01-13          19.0               5.0           0              NaN                 NaN                        NaN                           0.0                   1                         1
+1991-01-14           7.0               1.0         195              6.0           30.769231                        4.0                           2.0                   0                         0
+1991-01-15           7.0               0.0         163              6.0           36.809816                        6.0                           5.0                   0                         0
+1991-01-16           8.0               2.0         184             16.0           86.956522                        1.0                           0.0                   0                         0
+1991-01-17           2.0               1.0         219             20.0           91.324201                        3.0                           1.0                   0                         0
+1991-01-18           0.0               0.0         127              6.0           47.244094                        1.0                           0.0                   0                         0
+
+Done. Files written to C:\Users\mvwna\OneDrive\PhD_Apps\Writing_Sample\USSR_Analysis\Replication_Package\build\output

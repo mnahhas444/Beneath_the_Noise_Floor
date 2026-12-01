@@ -1,0 +1,21 @@
+part,mode,statistic,false_positive,power_main,n_main,power_2x,n_2x,power_main_two_sided,n_null,c,k
+power,pinned,u15_agg_ac1,0.05,0.19,200.0,0.645,200.0,0.13,300.0,,
+power,pinned,u15_csd_var_trend,0.05,0.06,200.0,0.35,200.0,0.07,300.0,,
+power,pinned,u15_agg_persistence,0.05,0.215,200.0,0.6,200.0,0.16,300.0,,
+power,pinned,u15_agg_fano,0.05,0.06,200.0,0.615,200.0,0.06,300.0,,
+power,pinned,u14_agg_ac1,0.05,0.205,200.0,0.66,200.0,0.11,300.0,,
+power,pinned,u14_csd_var_trend,0.05,0.07,200.0,0.425,200.0,0.085,300.0,,
+power,pinned,u14_agg_persistence,0.05,0.235,200.0,0.715,200.0,0.19,300.0,,
+power,pinned,u14_agg_fano,0.05,0.065,200.0,0.595,200.0,0.065,300.0,,
+power,unpinned,u15_agg_ac1,0.05,0.135,200.0,0.26,200.0,0.115,300.0,,
+power,unpinned,u15_csd_var_trend,0.05,0.09,200.0,0.065,200.0,0.05,300.0,,
+power,unpinned,u15_agg_persistence,0.05,0.165,200.0,0.32,200.0,0.14,300.0,,
+power,unpinned,u15_agg_fano,0.05,0.14,200.0,0.24,200.0,0.14,300.0,,
+power,unpinned,u14_agg_ac1,0.05,0.16,200.0,0.27,200.0,0.12,300.0,,
+power,unpinned,u14_csd_var_trend,0.05,0.085,200.0,0.03,200.0,0.03,300.0,,
+power,unpinned,u14_agg_persistence,0.05,0.245,200.0,0.49,200.0,0.19,300.0,,
+power,unpinned,u14_agg_fano,0.05,0.145,200.0,0.265,200.0,0.145,300.0,,
+power,unpinned,rep_z,0.05,0.925,200.0,1.0,200.0,0.785,300.0,,
+level offset,unpinned,,,,,,,,,0.0,-0.0376
+level offset,unpinned,,,,,,,,,0.159,-0.0522
+level offset,unpinned,,,,,,,,,0.318,-0.145

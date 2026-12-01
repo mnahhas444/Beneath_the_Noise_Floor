@@ -1,0 +1,5 @@
+cities at risk: 15 republics, 34272 city-months, 238 first adoptions
+recent adoption in own republic: OR 1.85 (95% 1.10-3.10), z 2.31
+check: IRLS coefficient 0.6128 vs statsmodels 0.6128
+calendar-shift permutation: p = 0.099 (null mean OR 0.78, 120 shifts)
+saved output\stage2\RESULTS_secessionist_diffusion.csv

@@ -1,0 +1,10 @@
+analysis,specification,b,z,lag2_z,lead_z
+Union cross-channel,Protest -> legal (SWB),0.119,1.79,-0.75,-0.79
+Union cross-channel,Legal (SWB) -> protest,-0.017,-0.26,-1.22,2.23
+Union cross-channel,"Protest -> legal (NYT+WSJ, to 1990)",-0.04,-0.19,0.04,1.25
+Union cross-channel,Legal (NYT+WSJ) -> protest (to 1990),0.072,1.15,-0.57,-0.13
+Union cross-channel,Demonstrations -> violence,0.167,1.18,-0.18,1.07
+Union cross-channel,Violence -> demonstrations,0.022,0.48,-0.33,2.03
+Union cross-channel,Protest -> bloc relations (to the Wall),0.048,0.47,-0.0,1.17
+Union cross-channel,Bloc relations -> protest (to the Wall),0.144,2.15,-0.09,1.58
+Union cross-channel,Bloc relations -> legal (to the Wall),0.032,0.37,-0.18,-1.87

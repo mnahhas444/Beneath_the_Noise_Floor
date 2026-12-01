@@ -1,0 +1,6 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+              channel                   window  var_slope  ac1_slope  p_var  p_ac1  p_channel    phi  holm_supported
+Domestic mobilization 1 Jan 1987 - 25 Dec 1991     0.0007     0.0001    1.0  0.985        1.0 0.1870           False
+Center-republic legal 1 Jan 1985 - 25 Dec 1991     0.0004     0.0001    1.0  0.975        1.0 0.0554           False
+   Bloc-state protest  1 Jan 1985 - 9 Nov 1989     0.0004     0.0000    1.0  0.625        1.0 0.1187           False

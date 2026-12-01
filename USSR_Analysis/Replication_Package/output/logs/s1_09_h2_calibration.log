@@ -1,0 +1,5 @@
+                                  scenario  histories  mean_events  mean_tau  share_above_critical  share_above_0511  critical_tau
+                S1 constant n = 0.5 (null)        400         4727    -0.002                 0.048             0.062         0.511
+            S2 n rising 0.3 -> 0.9 (power)        400         4796     0.591                 0.692             0.748         0.511
+                          S0 no excitation        400         4734    -0.015                 0.015             0.028         0.511
+S3 no excitation, overdispersed background        400         4725    -0.018                 0.018             0.018         0.511

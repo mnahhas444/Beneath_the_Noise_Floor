@@ -1,0 +1,29 @@
+NB dispersion (ML): 0.557
+1 main         Regional neighbors                               b=+0.159 z=+3.3 lead z=+0.1
+1 main         Regional neighbors                               b=+0.161 z=+4.0 lead z=-0.4
+{'section': '2 falsify', 'specification': 'Same-week neighbors (nb0) alongside lag 1', 'model': 'NB(0.56)', 'b': np.float64(-0.231), 'z': np.float64(-3.38), 'lead_z': nan, 'obs': 3598}
+{'section': '2 falsify', 'specification': 'Placebo neighbors from a random other region (20 draws)', 'model': 'NB(0.56)', 'b': nan, 'z': -0.86, 'lead_z': nan, 'obs': nan, 'note': 'median z; max z 1.32; share z >= main 0.00'}
+{'section': '2 falsify (simulated)', 'specification': "Lead (neighbors' next week): observed z vs simulated histories", 'model': 'NB(0.56)', 'b': nan, 'z': np.float64(0.08), 'lead_z': nan, 'obs': nan, 'note': 'no spillover: mean z -1.56 (sd 1.19), observed at percentile 0.97; spillover 0.159: mean z +0.96 (sd 1.17), percentile 0.20; 60 histories each'}
+{'section': '2 falsify (simulated)', 'specification': 'Same-week neighbors: observed z vs simulated histories', 'model': 'NB(0.56)', 'b': nan, 'z': np.float64(-3.38), 'lead_z': nan, 'obs': nan, 'note': 'no spillover: mean z -6.22 (sd 3.13), observed at percentile 0.90; spillover 0.159: mean z -5.57 (sd 2.38), percentile 0.93; 60 histories each'}
+3 neighbors    Shared borders                                   b=+0.047 z=+0.6 lead z=-0.5
+3 neighbors    Shared borders                                   b=+0.138 z=+2.3 lead z=-1.5
+3 neighbors    Shared borders, Russia not a sender              b=+0.077 z=+1.5 lead z=-0.9
+3 neighbors    Shared borders, Russia not a sender              b=+0.098 z=+1.8 lead z=-1.4
+4 exclusions   Drop Armenia and Azerbaijan (Karabakh), regional neighbors b=+0.270 z=+4.5 lead z=+1.8
+4 exclusions   Drop the Caucasus, regional neighbors            b=+0.270 z=+4.5 lead z=+1.8
+4 exclusions   Drop Armenia and Azerbaijan (Karabakh), shared borders b=+0.062 z=+0.6 lead z=-0.4
+4 exclusions   Drop the Caucasus, shared borders                b=+0.028 z=+0.3 lead z=-0.4
+4 exclusions   Leave out Baltic                                 b=+0.124 z=+2.5 lead z=-0.7
+4 exclusions   Leave out West                                   b=+0.112 z=+1.7 lead z=-1.2
+4 exclusions   Leave out CAsia                                  b=+0.152 z=+2.8 lead z=+0.0
+4 periods      1987-1988                                        b=+0.264 z=+1.8 lead z=+2.2
+4 periods      1989                                             b=+0.143 z=+2.3 lead z=+0.3
+4 periods      1990-1991                                        b=+0.154 z=+2.6 lead z=-0.6
+4 periods      1987-1990 (before 1991)                          b=+0.182 z=+2.9 lead z=+0.4
+5 lags         Two-week aggregation                             b=+0.103 z=+2.1 lead z=+1.1
+events sharing a citation with a regional neighbor's event within 14 days: 1117 of 4736
+6 co-reporting Co-reported events removed (23.6% of events)     b=+0.097 z=+1.8 lead z=-0.8
+{'section': '7 permutation', 'specification': 'Regional neighbors', 'model': 'NB(0.56)', 'b': np.float64(0.159), 'z': nan, 'lead_z': nan, 'obs': nan, 'note': 'time-shift p (one-sided) = 0.010; null mean +0.006, sd 0.056, max +0.128; 100 shifts'}
+{'section': '7 permutation', 'specification': 'Shared borders, Russia not a sender', 'model': 'NB(0.56)', 'b': np.float64(0.077), 'z': nan, 'lead_z': nan, 'obs': nan, 'note': 'time-shift p (one-sided) = 0.168; null mean +0.009, sd 0.061, max +0.167; 100 shifts'}
+{'section': '7 permutation', 'specification': 'Regional neighbors, co-reported events removed', 'model': 'NB(0.56)', 'b': np.float64(0.097), 'z': nan, 'lead_z': nan, 'obs': nan, 'note': 'time-shift p (one-sided) = 0.069; null mean -0.005, sd 0.068, max +0.190; 100 shifts'}
+saved output\stage2\RESULTS_neighbor_protest_spillover.csv

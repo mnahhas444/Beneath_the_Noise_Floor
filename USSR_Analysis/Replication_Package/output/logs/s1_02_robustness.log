@@ -1,0 +1,58 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+smoothing    30     60    120
+window                       
+120        0.860  0.875  0.88
+180        0.870  0.895  0.90
+365        0.605  0.645  0.71
+R1 large demonstrations (df 10): tau = 0.111, p = 0.500, fallback: none
+R3 background df 6: tau = -0.022, p = 0.585, fallback: none
+R3 background df 15: tau = 0.244, p = 0.260, fallback: none
+             pair  lag_search     slope  windows  skipped_share  dropped
+0  domestic-legal        True  0.000058     1641            0.0    False
+1   domestic-bloc       False -0.000170      865            0.0    False
+2      bloc-legal        True -0.000059     1595            0.0    False
+Second observer: statistic -5.688e-05, p = 0.815
+             pair  lag_search     slope  windows  skipped_share  dropped
+0  domestic-legal       False  0.000033     1641            0.0    False
+1   domestic-bloc       False -0.000176      865            0.0    False
+2      bloc-legal        True -0.000032     1595            0.0    False
+Restricted domestic: statistic -5.845e-05, p = 0.920
+Rate ratio 1990-91 vs 1985-89 = 3.560, p = 0.001 (60 vs 24 months)
+P1 Western controls 1985-89: AC1 slope -1.158e-04, p = 0.980
+             pair  lag_search     slope  windows  skipped_share  dropped
+0  domestic-legal       False -0.000047     1648            0.0    False
+1   domestic-bloc       False -0.000005     1648            0.0    False
+2      bloc-legal       False -0.000027     1648            0.0    False
+P2 quiet period 1980-84: statistic -2.632e-05, p = 0.830
+      soviet_share  world_share
+date                           
+1985         0.061        0.128
+1986         0.086        0.125
+1987         0.095        0.128
+1988         0.089        0.119
+1989         0.103        0.114
+1990         0.096        0.103
+1991         0.125        0.100
+{'soviet_trend': 0.0982, 'world_trend': -0.0519, 'difference': 0.1501, 'se': 0.0271, 'z': 5.5302, 'p_one_sided': 1.0, 'dispersion': 2.548, 'flag': False}
+No flag
+                                                   check  statistic     p
+                                           Grid w120 s30  -0.000062 0.860
+                                           Grid w120 s60  -0.000068 0.875
+                                          Grid w120 s120  -0.000071 0.880
+                                           Grid w180 s30  -0.000060 0.870
+                                           Grid w180 s60  -0.000069 0.895
+                                          Grid w180 s120  -0.000075 0.900
+                                           Grid w365 s30  -0.000025 0.605
+                                           Grid w365 s60  -0.000031 0.645
+                                          Grid w365 s120  -0.000037 0.710
+                         R1 large demonstrations (df 10)   0.111111 0.500
+                                      R3 background df 6  -0.022222 0.585
+                                     R3 background df 15   0.244444 0.260
+                               Second observer (NYT+WSJ)  -0.000057 0.815
+                             Restricted Phoenix domestic  -0.000058 0.920
+                           Legal contention (rate ratio)   3.559563 0.001
+Placebo P1 (bloc slowing test, Western controls 1985-89)  -0.000116 0.980
+                         Placebo P2 (synchrony, 1980-84)  -0.000026 0.830
+      Hard-event share (Soviet minus other-events trend)   0.150099 1.000
+Saved Tables 3 and A1 (.docx) to output/stage1

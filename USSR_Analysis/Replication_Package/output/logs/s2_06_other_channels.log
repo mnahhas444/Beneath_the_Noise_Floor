@@ -1,0 +1,36 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+{'analysis': 'Union cross-channel', 'specification': 'Protest -> legal (SWB)', 'b': np.float64(0.119), 'z': np.float64(1.79), 'lag2_z': np.float64(-0.75), 'lead_z': np.float64(-0.79)}
+{'analysis': 'Union cross-channel', 'specification': 'Legal (SWB) -> protest', 'b': np.float64(-0.017), 'z': np.float64(-0.26), 'lag2_z': np.float64(-1.22), 'lead_z': np.float64(2.23)}
+{'analysis': 'Union cross-channel', 'specification': 'Protest -> legal (NYT+WSJ, to 1990)', 'b': np.float64(-0.04), 'z': np.float64(-0.19), 'lag2_z': np.float64(0.04), 'lead_z': np.float64(1.25)}
+{'analysis': 'Union cross-channel', 'specification': 'Legal (NYT+WSJ) -> protest (to 1990)', 'b': np.float64(0.072), 'z': np.float64(1.15), 'lag2_z': np.float64(-0.57), 'lead_z': np.float64(-0.13)}
+{'analysis': 'Union cross-channel', 'specification': 'Demonstrations -> violence', 'b': np.float64(0.167), 'z': np.float64(1.18), 'lag2_z': np.float64(-0.18), 'lead_z': np.float64(1.07)}
+{'analysis': 'Union cross-channel', 'specification': 'Violence -> demonstrations', 'b': np.float64(0.022), 'z': np.float64(0.48), 'lag2_z': np.float64(-0.33), 'lead_z': np.float64(2.03)}
+{'analysis': 'Union cross-channel', 'specification': 'Protest -> bloc relations (to the Wall)', 'b': np.float64(0.048), 'z': np.float64(0.47), 'lag2_z': np.float64(-0.0), 'lead_z': np.float64(1.17)}
+{'analysis': 'Union cross-channel', 'specification': 'Bloc relations -> protest (to the Wall)', 'b': np.float64(0.144), 'z': np.float64(2.15), 'lag2_z': np.float64(-0.09), 'lead_z': np.float64(1.58)}
+{'analysis': 'Union cross-channel', 'specification': 'Bloc relations -> legal (to the Wall)', 'b': np.float64(0.032), 'z': np.float64(0.37), 'lag2_z': np.float64(-0.18), 'lead_z': np.float64(-1.87)}
+saved output\appendix\RESULTS_union_cross_channel.csv
+            episode  target_before  target_after  target_ratio  neighbors_ratio  rest_of_union_ratio
+ Tbilisi 1989-04-09           2.00          3.83          1.92             2.38                 0.97
+    Baku 1990-01-19           3.17          1.83          0.58             1.16                 2.68
+Dushanbe 1990-02-12           0.33          0.00          0.00             0.83                 1.06
+ Vilnius 1991-01-13           0.67          1.50          2.25             3.00                 1.61
+    Riga 1991-01-20           1.00          0.50          0.50             0.42                 1.16
+saved output\appendix\RESULTS_repression_episodes.csv
+                                              analysis     b    z  lead_z
+Bloc protest -> western republics, Jan 1987 - Jun 1990 0.181 1.79   -0.58
+saved output\appendix\RESULTS_bloc_to_republics.csv
+              signals  n                        series  log_after_before  ratio  placebo_mean  p_two_sided
+          all signals 13                       protest             0.117   1.12         0.016        0.456
+          all signals 13                      violence            -0.068   0.93         0.016        0.520
+          all signals 13 legal (SWB, per 1,000 events)             0.015   1.02         0.013        0.989
+           repression  5                       protest             0.096   1.10         0.010        0.693
+           repression  5                      violence            -0.499   0.61         0.016        0.021
+           repression  5 legal (SWB, per 1,000 events)            -0.201   0.82         0.024        0.519
+          concessions  2                       protest             0.120   1.13         0.007        0.726
+          concessions  2                      violence             0.318   1.37         0.019        0.349
+          concessions  2 legal (SWB, per 1,000 events)            -0.051   0.95         0.009        0.897
+restrictions/coercion  3                       protest            -0.100   0.90         0.020        0.648
+restrictions/coercion  3                      violence             0.135   1.14         0.003        0.602
+restrictions/coercion  3 legal (SWB, per 1,000 events)             0.146   1.16         0.005        0.736
+saved output\appendix\RESULTS_centre_signals.csv

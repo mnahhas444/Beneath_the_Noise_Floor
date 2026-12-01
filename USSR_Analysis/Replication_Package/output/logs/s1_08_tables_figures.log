@@ -1,0 +1,96 @@
+
+Simulation calibration of the synchrony test
+                               Scenario                              Kind Simulated datasets Rejection rate, p ≤ 0.02 (decision rule) 95% interval Rejection rate, p ≤ 0.05
+                   independent channels False alarms (no rising coupling)                400                                    0.030    0.02–0.05                    0.062
+shared reporting drift (legal and bloc) False alarms (no rising coupling)                400                                    0.025    0.01–0.05                    0.080
+                constant coupling (0.3) False alarms (no rising coupling)                400                                    0.330    0.29–0.38                    0.468
+            channels slowing separately False alarms (no rising coupling)                400                                    0.035    0.02–0.06                    0.060
+                coupling rising 0 → 0.3           Power (rising coupling)                400                                    0.307    0.26–0.35                    0.448
+                coupling rising 0 → 0.6           Power (rising coupling)                400                                    0.767    0.72–0.81                    0.855
+saved TABLE_synchrony_calibration.docx
+
+Simulation calibration of the bloc slowing test
+                           Scenario                           Kind Simulated datasets Rejection rate, p ≤ 0.05 95% interval Rejection rate, p ≤ 0.025 (Holm, smaller of two p)
+              constant memory (0.5) False alarms (constant memory)                400                    0.443    0.39–0.49                                              0.318
+memory rising 0.5 → 0.85 (moderate)          Power (rising memory)                400                    0.823    0.78–0.86                                              0.743
+  memory rising 0.5 → 0.97 (strong)          Power (rising memory)                400                    0.865    0.83–0.90                                              0.780
+saved TABLE_H3_calibration.docx
+
+Synchrony of domestic mobilization and centre-republic legal contention, bloc channel dropped
+                    Panel                                       Specification Slope of rolling correlation (per year)      p Mean correlation, first year Mean correlation, last year
+   Primary observer (SWB)                                Domestic–legal (SWB)                                 -0.0014  0.408                        0.110                       0.104
+                                                   Excluding Vilnius ±30 days                                 -0.0095  0.656                        0.110                       0.079
+                                   Excluding Vilnius and August coup ±30 days                                 -0.0032  0.537                        0.110                       0.116
+                                                          SWB, 1987-1990 only                                 -0.0029  0.483                        0.110                       0.129
+Second observer (NYT+WSJ)                            Domestic–legal (NYT+WSJ)                                 +0.0213 0.017*                        0.047                       0.172
+                          NYT+WSJ, 1987-1990 only (before NYT pipeline break)                                 +0.0040  0.366                        0.047                       0.082
+saved TABLE_two_channel_synchrony.docx
+
+Weekly lead-lag correlation of domestic mobilization and centre-republic legal contention
+Lag (weeks) 1987–1991 (band ±0.124) 1987–1989 (band ±0.160) 1990–1991 (band ±0.196)
+         -6                  -0.018                  -0.101                  +0.036
+         -5                  -0.084                  -0.048                  -0.103
+         -4                  -0.061                  -0.060                  -0.054
+         -3                  -0.078                  -0.120                  -0.020
+         -2                  +0.004                  +0.050                  -0.038
+         -1                  +0.020                  -0.093                  +0.116
+          0                  +0.108                  +0.070                  +0.146
+         +1                 +0.127†                 +0.170†                  +0.097
+         +2                  +0.063                  +0.148                  -0.010
+         +3                  -0.091                  +0.013                  -0.166
+         +4                  -0.087                  -0.015                  -0.098
+         +5                  -0.036                  -0.004                  -0.015
+         +6                  +0.037                  +0.060                  +0.038
+saved TABLE_lead_lag.docx
+saved FIGURE_lead_lag.png/.pdf/.docx
+
+Power of the two-channel synchrony test by event density
+        Coupling at end of 1991       ×0.25        ×0.5 ×1 (observed)          ×2          ×4
+0.0 (no coupling: false alarms) 0.06 (0.03) 0.08 (0.05)   0.07 (0.04) 0.09 (0.04) 0.07 (0.04)
+                            0.2 0.14 (0.09) 0.20 (0.14)   0.19 (0.12) 0.20 (0.13) 0.21 (0.15)
+                            0.4 0.37 (0.23) 0.47 (0.30)   0.47 (0.34) 0.51 (0.41) 0.48 (0.36)
+                            0.6 0.61 (0.41) 0.69 (0.56)   0.79 (0.67) 0.84 (0.74) 0.80 (0.70)
+saved TABLE_power_by_density.docx
+saved FIGURE_power_by_density.png/.pdf/.docx
+
+Event level and dispersion in the domestic channels
+                           Channel                   Year Mean daily level Raw variance Fano factor Residual variance
+Domestic mobilization (Beissinger)                   1987             0.31         0.54        1.76              0.96
+                                                     1988             1.93         4.07        2.11              1.57
+                                                     1989             4.50        16.03        3.56              2.12
+                                                     1990             4.38        20.53        4.69              1.88
+                                                     1991             3.52        13.70        3.90              1.84
+                                   Correlation with level                          0.81        0.67              0.91
+       Centre-republic legal (SWB)                   1985             0.30         0.44        1.59              1.08
+                                                     1986             0.41         0.53        1.53              1.19
+                                                     1987             0.48         0.79        1.73              1.25
+                                                     1988             1.05         2.43        2.70              1.43
+                                                     1989             1.21         3.37        2.92              1.58
+                                                     1990             1.25         3.94        2.55              1.54
+                                                     1991             2.86        14.54        3.83              2.33
+                                   Correlation with level                          0.87        0.46              0.92
+saved TABLE_level_dispersion.docx
+
+Stage 1: aggregate early-warning tests, power and false alarms
+               Test                                                           Series and window                                                 Statistic Estimate     p                                        Decision rule Supported Power (moderate / strong) False alarms
+Synchrony (primary) Domestic mobilization, center-republic legal, bloc-state protest, 1985-1991      Mean slope of 180-day rolling correlation (per year)  -0.0250 0.895                                             p ≤ 0.02         ✗             0.307 / 0.767       0.035ᵃ
+   Domestic - legal                                                    1 Jan 1987 - 25 Dec 1991                                     Pair slope (per year)  -0.0014                                                                                                            
+    Domestic - bloc                                                     1 Jan 1987 - 9 Nov 1989                                     Pair slope (per year)  -0.0621                                                                                                            
+       Bloc - legal                                                     1 Jan 1985 - 9 Nov 1989                                     Pair slope (per year)  -0.0117                                                                                                            
+    Self-excitation                       Beissinger demonstrations, 1987-1991 (ten half-years)            Kendall's τ, branching ratio against half-year   +0.111 0.395 Holm (α = 0.05); must also hold in robustness checks         ✗                — / 0.692ᵇ            —
+       Bloc slowing                                 Bloc-state protest, 1 Jan 1985 - 9 Nov 1989 Slope of 180-day rolling lag-1 autocorrelation (per year)  +0.0067 0.380                                      Holm (α = 0.05)         ✗            0.823 / 0.865ᶜ       0.443ᶜ
+saved TABLE_stage1_tests.docx
+
+Stage 1: robustness checks
+           Test                      Check                                                                     What it tests                Estimate           p                        Outcome
+      Synchrony    Settings grid (9 cells)                                Window 120/180/365 days × smoothing 30/60/120 days      -0.0273 to -0.0090 0.605-0.900                       9/9 null
+                           Second observer                                   NYT + WSJ in place of SWB for the legal channel                 -0.0208       0.815                         ✓ null
+                Restricted domestic series                   SWB movement-conflict events in the USSR in place of Beissinger                 -0.0213       0.920                         ✓ null
+                     Placebo: quiet period                                                            Synchrony in 1980-1984                 -0.0096       0.830              ✓ no false signal
+Self-excitation  Large demonstrations only                                           Demonstrations with 4,000+ participants              τ = +0.111       0.500                         ✓ null
+                  Less flexible background                                            Hawkes background with 6 df (main: 10)              τ = -0.022       0.585                         ✓ null
+                  More flexible background                                                      Hawkes background with 15 df              τ = +0.244       0.260                         ✓ null
+   Bloc slowing  Placebo: Western controls Same test on protest in the FRG, Netherlands and Austria, 1 Jan 1985 - 9 Nov 1989                 -0.0423       0.980              ✓ no false signal
+    Measurement     Legal channel validity                          Rate of center-republic legal events, 1990-91 vs 1985-89       Rate ratio = 3.56     0.001** ✓ channel registers escalation
+                          Hard-event share        Does the Soviet hard-event share fall faster than in SWB's other coverage? +0.150 (logit per year)       1.000        ✓ no reporting dilution
+saved TABLE_stage1_robustness.docx

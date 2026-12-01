@@ -1,0 +1,16 @@
+[1] GDR80-90: checksum OK, 1076 events
+[1] Poland84-85: checksum OK, 846 events
+[1] Poland86-87: checksum OK, 546 events
+[1] Poland88-89: checksum OK, 1065 events
+[1] Hungary80-95: checksum OK, 367 events
+[1] Czechoslovakia80-89: checksum OK, 520 events
+[1] Bulgaria80-89: checksum OK, 313 events
+[1] Romania80-95: checksum OK, 1320 events
+[1] Austria80-95: checksum OK, 503 events
+[1] Netherlands80-95: checksum OK, 2293 events
+[1] FRG84-86: checksum OK, 1082 events
+[1] FRG87-89: checksum OK, 866 events
+[2] francisco_events.csv: 10797 events, 5920 episode starts
+{'Austria': 503, 'Bulgaria': 313, 'Czechoslovakia': 520, 'FRG': 1948, 'GDR': 1076, 'Hungary': 367, 'Netherlands': 2293, 'Poland': 2457, 'Romania': 1320}
+by kind: {'protest': 8748, 'coercion': 921, 'exit': 407, 'violence': 356, 'concession': 314, 'other': 27, 'regime': 24}
+acts classed as other: {'statement': 22, 'escape': 1, 'surrender': 1, 'hide': 1, 'support': 1, 'convoy': 1}

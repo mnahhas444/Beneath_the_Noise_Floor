@@ -1,0 +1,21 @@
+series,control,counting,events,ac1_rising_p_AR1,var_rising_p_AR1,ac1_rising_p_poisson,var_rising_p_poisson,ac1_rising_p_shuffle,var_rising_p_shuffle
+Bloc pooled,False,raw rows,2340,0.002,0.002,0.01,0.003,0.123,0.57
+GDR,False,raw rows,470,0.994,0.002,0.043,0.99,0.003,0.963
+Poland,False,raw rows,1117,0.002,0.002,0.003,0.003,0.603,0.677
+Hungary,False,raw rows,84,0.964,0.002,0.113,0.723,0.003,0.953
+Czechoslovakia,False,raw rows,180,0.002,0.002,0.003,0.823,0.003,0.79
+Bulgaria,False,raw rows,219,0.998,0.002,0.117,1.0,0.003,0.97
+Romania,False,raw rows,85,1.0,1.0,0.993,0.01,0.907,0.057
+FRG,True,raw rows,1320,0.004,0.984,0.01,1.0,0.13,0.63
+Netherlands,True,raw rows,760,0.002,0.002,0.003,0.003,0.003,0.97
+Austria,True,raw rows,136,0.312,0.004,0.277,0.547,0.407,0.04
+Bloc pooled,False,episodes,1289,0.366,0.002,,,,
+GDR,False,episodes,209,1.0,0.002,,,,
+Poland,False,episodes,772,0.202,0.006,,,,
+Hungary,False,episodes,59,1.0,0.002,,,,
+Czechoslovakia,False,episodes,101,0.548,0.002,,,,
+Bulgaria,False,episodes,42,1.0,0.002,,,,
+Romania,False,episodes,24,0.998,0.002,,,,
+FRG,True,episodes,873,0.974,0.784,,,,
+Netherlands,True,episodes,145,0.918,0.724,,,,
+Austria,True,episodes,110,0.51,0.018,,,,

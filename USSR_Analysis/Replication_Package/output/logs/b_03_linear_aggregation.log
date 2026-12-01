@@ -1,0 +1,46 @@
+1000 histories per cell; 152 cells already saved
+No common shocks | regional done
+No common shocks | borders done
+No common shocks | random (same density) done
+No common shocks | dense random (half of pairs) done
+Union-wide shocks | regional done
+Union-wide shocks | borders done
+Union-wide shocks | random (same density) done
+Union-wide shocks | dense random (half of pairs) done
+Union-wide shocks, same path every history | regional done
+Union-wide shocks, same path every history | borders done
+Union-wide shocks, same path every history | random (same density) done
+Union-wide shocks, same path every history | dense random (half of pairs) done
+Union-wide + regional shocks | regional done
+Union-wide + regional shocks | borders done
+Union-wide + regional shocks | random (same density) done
+Union-wide + regional shocks | dense random (half of pairs) done
+simulations done
+                                  scenario                      network    q  republic_power  union_power
+                          No common shocks                     regional 0.20           0.957        0.509
+                          No common shocks                      borders 0.20           0.971        0.625
+                          No common shocks        random (same density) 0.15           0.954        0.422
+                          No common shocks dense random (half of pairs) 0.30           0.963        0.966
+                         Union-wide shocks                     regional 0.15           0.991        0.307
+                         Union-wide shocks                      borders 0.10           0.977        0.216
+                         Union-wide shocks        random (same density) 0.10           0.956        0.236
+                         Union-wide shocks dense random (half of pairs) 0.15           0.973        0.440
+Union-wide shocks, same path every history                     regional 0.15           0.997        1.000
+Union-wide shocks, same path every history                      borders 0.10           0.988        0.991
+Union-wide shocks, same path every history        random (same density) 0.10           0.959        0.994
+Union-wide shocks, same path every history dense random (half of pairs) 0.15           0.967        1.000
+              Union-wide + regional shocks                     regional 0.20           0.904        0.397
+              Union-wide + regional shocks                      borders 0.15           0.987        0.391
+              Union-wide + regional shocks        random (same density) 0.15           0.985        0.341
+              Union-wide + regional shocks dense random (half of pairs) 0.20           0.984        0.634
+saved output\bridge\RESULTS_linear_aggregation.csv
+                                                                    case  histories  mean_lag_t  mean_lead_t  share_lag_gt_1_96_and_lead_lt_1  false_alarm_rate
+                                                Spillover only (q = .15)       1000        4.16        -0.10                            0.845               NaN
+                                               Regional shocks, phi = .5       1000        8.64        16.59                            0.000               NaN
+                                               Regional shocks, phi = .8       1000       14.74        15.81                            0.000               NaN
+                                            Regional shocks, white noise       1000       -0.04         7.06                            0.000               NaN
+Regional shocks alone (sd 0.5), no spillover: republic test false alarms       1000         NaN          NaN                              NaN             0.996
+Regional shocks alone (sd 1.0), no spillover: republic test false alarms       1000         NaN          NaN                              NaN             1.000
+Regional shocks alone (sd 2.0), no spillover: republic test false alarms       1000         NaN          NaN                              NaN             1.000
+saved output\bridge\RESULTS_linear_leadlag.csv
+saved output\bridge\RESULTS_linear_networks.csv

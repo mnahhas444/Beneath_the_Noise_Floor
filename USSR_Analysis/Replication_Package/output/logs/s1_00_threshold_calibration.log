@@ -1,0 +1,43 @@
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+data: USSR_daily_1979_1991.csv sha256 1c06a0c5f11d
+data: francisco_events.csv sha256 ef971e5d3047
+latent scale by channel: {'domestic': np.float64(0.7), 'legal': np.float64(1.6), 'bloc': np.float64(2.1)} | observed residual variance: {'domestic': np.float64(1.63), 'legal': np.float64(1.39), 'bloc': np.float64(1.11)}
+                                     scenario  datasets  reject_p_le_0_02 interval_95  reject_p_le_0_05
+                   Null: independent channels       400             0.030   0.02-0.05             0.062
+Null: shared reporting drift (legal and bloc)       400             0.025   0.01-0.05             0.080
+                Null: constant coupling (0.3)       400             0.330   0.29-0.38             0.468
+            Null: channels slowing separately       400             0.035   0.02-0.06             0.060
+              Power: coupling rising 0 -> 0.3       400             0.307   0.26-0.35             0.448
+              Power: coupling rising 0 -> 0.6       400             0.767   0.72-0.81             0.855
+saved output\stage1\RESULTS_threshold_calibration.csv
+H3 bloc latent scale (memory 0.5): 0.75
+                                      scenario  datasets  reject_p_le_0_05 interval_95  reject_p_le_0_025
+                H3 null: constant memory (0.5)       400             0.443   0.39-0.49              0.318
+H3 power: memory rising 0.5 -> 0.85 (moderate)       400             0.823   0.78-0.86              0.743
+  H3 power: memory rising 0.5 -> 0.97 (strong)       400             0.865   0.83-0.90              0.780
+saved output\stage1\RESULTS_H3_calibration.csv
