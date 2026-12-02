@@ -56,4 +56,4 @@ Nahhas, M. V. (2026). *Beneath the Noise Floor: Detecting Early Warning Signals 
 
 ## Contact
 
-Michael V. Nahhas: mvwnahhas@gmail.com
+Michael V. Nahhas ([github.com/mnahhas444](https://github.com/mnahhas444))
