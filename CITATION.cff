@@ -5,7 +5,6 @@ type: software
 authors:
   - family-names: Nahhas
     given-names: Michael V.
-    email: mvwnahhas@gmail.com
 repository-code: "https://github.com/mnahhas444/Beneath_the_Noise_Floor"
 date-released: 2026-12-01
 keywords:
