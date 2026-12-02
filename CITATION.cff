@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Beneath the Noise Floor: Detecting Early Warning Signals and Lateral Cascades in the Soviet Collapse"
+type: software
+authors:
+  - family-names: Nahhas
+    given-names: Michael V.
+    email: mvwnahhas@gmail.com
+repository-code: "https://github.com/mnahhas444/Beneath_the_Noise_Floor"
+date-released: 2026-12-01
+keywords:
+  - early warning
+  - critical slowing down
+  - diffusion
+  - hierarchy
+  - Soviet Union
+preferred-citation:
+  type: report
+  title: "Beneath the Noise Floor: Detecting Early Warning Signals and Lateral Cascades in the Soviet Collapse"
+  authors:
+    - family-names: Nahhas
+      given-names: Michael V.
+  year: 2026
+  month: 11
+  notes: "Working paper"
+  url: "https://github.com/mnahhas444/Beneath_the_Noise_Floor"
